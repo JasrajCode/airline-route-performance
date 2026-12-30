@@ -1,0 +1,31 @@
+{% set status = {"PASS": "Passed", "EXPLAINED": "Known issue", "FAIL": "New problem"} %}
+# What the data checks found
+
+Written by `uv run refresh`. {{ quality.total }} checks ran on data up to {{ period.end }}: {{ quality.passed }} passed and {{ quality.explained }} found {{ quality.exceptions }} exceptions between them, all listed below with their cause. Where I could not find the cause, it says so. Any exception that is not on this list stops the refresh.
+
+Airline codes: AS Alaska, HA Hawaiian, WN Southwest, F9 Frontier, AC Air Canada, QK Jazz (flies for Air Canada).
+
+## The checks
+
+| Group | Question | Looked at | Result |
+|---|---|---:|---|
+{% for c in quality.checks %}
+| {{ c.group }} | {{ c.question }} | {{ c.tested | count }} | {{ status[c.status] }}{{ " (%d)" | format(c.exceptions) if c.exceptions }} |
+{% endfor %}
+
+## What they found
+
+{% for issue in quality.issues %}
+### {{ loop.index }}. {{ issue.title }}
+
+**Cause.** {{ issue.cause }}
+
+**Effect.** {{ issue.effect }}
+
+| Where | What the check saw |
+|---|---|
+{% for e in issue.exceptions %}
+| {{ e.key }} | {{ e.detail }} |
+{% endfor %}
+
+{% endfor %}

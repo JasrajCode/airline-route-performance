@@ -1,0 +1,104 @@
+# Data problems found by the checks, with their cause and effect. Exceptions listed here are reported as
+# explained. Any other exception stops the refresh. Issues marked `highlight` are also shown in the README.
+
+[[issue]]
+check = "fuel_burn_by_books"
+keys = ["AS 2026Q1 type 889", "AS 2026Q2 type 889", "AS 2026Q3 type 889", "HA 2025Q3 type 696", "HA 2025Q4 type 696"]
+highlight = true
+title = "Alaska's wide-body costs are split wrongly between its domestic and international books"
+cause = "Alaska's 787s (type 889) appear to burn far more fuel per hour on domestic flights than the same aircraft does fleet-wide, and more each quarter, which is not physically possible. The fleet-wide figure is in line with American and United, so the total is right and only the split between the two sets of books is off. Hawaiian filed its A330s (type 696) the same way before the merger."
+effect = "Taken as filed, long Hawaii routes would look far worse than they are. Routes use the fleet-wide hourly cost of each aircraft type instead, and the leftover has its own line in the reconciliation table."
+
+[[issue]]
+check = "aircraft_hours_by_type"
+keys = ["F9 2025Q4 type 699", "F9 2025Q4 type 721", "F9 2025Q4 type 722", "F9 2026Q1 type 699", "F9 2026Q1 type 722"]
+highlight = true
+title = "Frontier mixed up the flying hours of three aircraft types, two quarters in a row"
+cause = "In Q4 2025 and Q1 2026 the hours filed for the A321 (699), A321neo (721) and A320neo (722) match T-100 closely once they are rotated one place: each type carries another type's hours. The dollar costs sit on the right types."
+effect = "Taken as filed, the A320neo would look nearly four times as expensive to fly as it is. Hourly costs use the hours from T-100 instead."
+
+[[issue]]
+check = "aircraft_hours_by_type"
+keys = ["AS 2026Q3 type 696 freighter", "HA 2025Q4 type 696 freighter"]
+title = "Freighter hours differ slightly between two sources"
+cause = "The A330 freighters Alaska inherited from Hawaiian are just outside the 10% tolerance. Cause not established."
+effect = "None on passenger routes: freighters carry their own costs and are not ranked."
+
+[[issue]]
+check = "one_cost_for_every_type"
+keys = ["HA 2025Q3", "HA 2025Q4"]
+title = "Hawaiian reported almost the same hourly cost for every aircraft type"
+cause = "Its last two filings before joining Alaska's give a small 717 and a wide-body A330 nearly the same cost per hour. That implies very different fuel prices per gallon for different aircraft in the same quarter, so costs were probably spread evenly by hour and not measured by type."
+effect = "Understates wide-body costs in one of the four quarters behind the ranking, and in the base quarter of the year-on-year comparison. Routes Hawaiian flew in 2025 are therefore left out of the route-level variance examples."
+
+[[issue]]
+check = "airport_code_changed"
+keys = ["PBI to DJT"]
+highlight = true
+title = "Palm Beach airport changed its code in the middle of the year"
+cause = "Palm Beach International (PBI) became Donald J. Trump International (DJT) on August 1, 2026, in every BTS file at once."
+effect = "Every Palm Beach route would have been split into two part-year routes. Old codes are now matched to the current one, using the permanent id BTS gives each airport."
+
+[[issue]]
+check = "airline_month_missing"
+keys = ["canada AC 2026-06", "canada QK 2025-06"]
+highlight = true
+title = "Air Canada and Jazz each have a month missing from T-100"
+cause = "There are no Air Canada rows for June 2026 and no Jazz rows for June 2025. Statistics Canada's border counts rise in both months, so the gap is in the filings."
+effect = "Second-quarter totals would show a fall in Canada–US travel that did not happen. The Canada section compares third quarters, where every airline is complete."
+
+[[issue]]
+check = "airline_month_missing"
+keys = ["domestic 9X 2025-09"]
+title = "Southern Airways Express has a month missing"
+cause = "A small commuter airline with no rows for September 2025."
+effect = "None: September 2025 is before the 12 months used for the ranking."
+
+[[issue]]
+check = "copied_month"
+keys = ["canada QK 2025-05"]
+title = "Jazz's May 2025 figures are a copy of April"
+cause = "Every row is identical to the month before, down to the passenger."
+effect = "Another reason the Canada section avoids second quarters."
+
+[[issue]]
+check = "canada_vs_statcan"
+keys = ["YUL 2025"]
+title = "Montreal is just outside tolerance against Statistics Canada in 2025"
+cause = "Mostly Jazz's missing June. With that month included, the gap would be within tolerance."
+effect = "None on third-quarter comparisons."
+
+[[issue]]
+check = "tickets_vs_t100"
+keys = ["AS 2025Q3", "AS 2025Q4", "AS 2026Q1", "AS 2026Q2", "AS 2026Q3", "HA 2025Q4"]
+title = "Alaska's ticket sample is smaller than its traffic"
+cause = "Award tickets are almost absent from Alaska's sample but common in those of the other large airlines, so Alaska appears to leave them out. The public survey also excludes trips that connect to an international flight."
+effect = "Little: average fares come from paying passengers only, and passenger counts come from T-100."
+
+[[issue]]
+check = "survey_vs_reported_revenue"
+keys = ["F9 2025Q3", "WN 2026Q2"]
+title = "Two quarters where survey fares run more than 10% above the accounts"
+cause = "Frontier in Q3 2025 and Southwest in Q2 2026. Cause not established. Every other airline-quarter is within 10%."
+effect = "Route revenue is scaled to the accounts, which moves all of an airline's routes together and leaves the ranking within the airline unchanged. It does affect how fast Frontier's fares appear to have risen, so the report quotes both sources."
+
+[[issue]]
+check = "fuel_price_two_schedules"
+keys = ["AS 2025Q3", "AS 2025Q4", "AS 2026Q1", "AS 2026Q2", "AS 2026Q3", "HA 2025Q3", "HA 2025Q4", "F9 2025Q3", "F9 2025Q4", "F9 2026Q1", "F9 2026Q2", "F9 2026Q3"]
+title = "Alaska and Frontier give different fuel prices in two different filings"
+cause = "The monthly fuel report (P-12a) and the quarterly aircraft cost schedule (P-5.2) agree almost exactly for Southwest but not for Alaska, Hawaiian or Frontier. Cause not established; differences in which fees and hedging results count as fuel are the likely reason."
+effect = "Costs use P-5.2, because it is the one that adds up to the airline's published total. The fuel price rise is large in both."
+
+[[issue]]
+check = "load_factor_over_100"
+keys = ["F9 ATL-SAT 2023-01"]
+title = "One flight record with one passenger more than it had seats"
+cause = "Cause not established. The record is off by one passenger."
+effect = "None: 2023 is not used in the route profit estimates."
+
+[[issue]]
+check = "block_below_air_time"
+keys = ["Q5 FAI-TKJ 2024-11"]
+title = "Two charter records with more time in the air than gate to gate"
+cause = "Cause not established. Both rows are from a small Alaskan charter operator."
+effect = "None: not one of the three airlines and not scheduled service."

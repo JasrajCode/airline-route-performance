@@ -1,0 +1,242 @@
+{% set f9 = variance.airlines.F9 %}
+{% set best, middle, worst = drivers.fifths[0], drivers.fifths[2], drivers.fifths[4] %}
+{% set san = {} %}{% for a in focus_airport.airlines %}{% set _ = san.update({a.carrier: a}) %}{% endfor %}
+{% set by_code = {} %}{% for a in airlines %}{% set _ = by_code.update({a.carrier: a}) %}{% endfor %}
+{% set sfo = reliability.biggest_rise[0] %}
+{% set late = reliability.correlation.late_share %}
+{% set punctual = {} %}{% for a in reliability.airlines %}{% set _ = punctual.update({(a.carrier, a.period): a}) %}{% endfor %}
+{% set ca_total = canada.total %}
+{% set ca = {} %}{% for q, rows in canada.airlines.items() %}{% for a in rows %}{% set _ = ca.update({(a.name, q): a}) %}{% endfor %}{% endfor %}
+{% set yvr = canada.airports[canada.after] | selectattr("name", "equalto", "YVR") | first %}
+{% set mine, repeat = forecast.test_scores[forecast.chosen], forecast.test_scores[forecast.baseline] %}
+{% set lost_most = variance.routes_fell[0] %}
+{% set spirit = variance.spirit_exit.extra_rise.values() | map(attribute="effect") | sort %}
+{% set fare_rise = {} %}{% for code, a in variance.airlines.items() %}{% set _ = fare_rise.update({code: a.accounts_fare_after / a.accounts_fare_before - 1}) %}{% endfor %}
+{% set market_names = {"AS": "Alaska", "WN": "Southwest", "F9": "Frontier", "Canada-US": "Canada–US, all airlines"} %}
+# Which airline routes make money?
+
+Airlines don't publish which of their routes make money. This project estimates it for {{ routes.ranked | count }} US routes flown by Southwest, Alaska and Frontier, using free government data. It also looks at what changed in a year, where flights run late, and how many passengers to expect next quarter.
+
+**Every route profit here is an estimate.** It combines a 40% sample of real tickets with the costs each airline reports to the government. Added up, the estimates match those reports ([how they work](#how-the-estimates-work)).
+
+Figures cover the {{ period.text }} unless they say otherwise, and are rounded. Built with SQL (DuckDB), Python and Excel{% if dashboard %}, with a Tableau dashboard{% endif %}.
+
+{% if dashboard %}
+**[Open the interactive dashboard]({{ dashboard }})**
+
+{% endif %}
+## The short version
+
+1. **Frontier's revenue grew {{ f9.revenue_growth | percent }} in a year, but it lost more money.** Its costs grew by more than its revenue, mainly because of extra flying, fuel and aircraft.
+2. **The most profitable routes are not the fullest ones.** The best fifth of routes fill {{ best.load_factor | percent }} of their seats, the worst fifth {{ worst.load_factor | percent }}. The difference is how much each passenger pays per mile.
+3. **New routes rank near the bottom, and San Diego has the most of them.** {{ new_routes.share_in_worst_fifth | percent }} of new routes are in the worst fifth.
+4. **Half of these airlines' San Francisco flights ran late** from {{ reliability.rise_from | month | replace(" 2026", "") }} to {{ period.end }}, up from {{ sfo.late_before | percent }} a year earlier, after the airport lost a third of its landing capacity.
+5. **Canada–US air travel in {{ canada.after | quarter_months }} was still {{ canada.still_missing | size }} below {{ canada.two_years_ago[:4] }}.** Canadians cut back. Americans did not.
+6. **My passenger forecast missed by {{ mine.wape | percent }} in {{ forecast.score_on[0][:4] }}, against {{ repeat.wape | percent }} for simply repeating last year.**
+
+## 1. Frontier: {{ f9.revenue_growth | percent }} more revenue, a bigger loss
+
+![Waterfall chart of Frontier's estimated domestic profit, from {{ f9.profit_before | millions }} in {{ variance.before | quarter }} to {{ f9.profit_after | millions }} in {{ variance.after | quarter }}. More passengers and higher prices add {{ (f9.volume + f9.price) | millions }}; more flying, fuel, aircraft and other costs take away more.](outputs/charts/frontier_bridge.png)
+
+Between {{ variance.before | quarter }} and {{ variance.after | quarter }}, Frontier's domestic revenue from tickets and fees went from {{ f9.revenue_before | millions }} to {{ f9.revenue_after | millions }}, but its costs grew by more. Splitting a change in profit into its causes is called a *variance analysis*. This one shows:
+
+- **Prices did most of the work.** Higher fares added {{ f9.price | millions }}. More passengers added {{ f9.volume | millions }}.
+- **Growth was expensive.** Frontier flew {{ f9.asm_growth | percent }} more *seat miles* (one seat flown one mile), which cost {{ f9.capacity | abs | millions }}.
+- **Fuel went from {{ f9.fuel_price_before | money }} to {{ f9.fuel_price_after | money }} a gallon**, which cost {{ f9.fuel_price | abs | millions }}.
+- **Aircraft rent and depreciation cost {{ f9.aircraft_cost | abs | millions }} more.** Over the same year, flights on its newer, larger A321neo rose {{ variance.fleet.growth | percent }}.
+
+Frontier's own filings point the same way: its reported domestic operating loss grew from {{ f9.filed_result_before | abs | millions }} to {{ f9.filed_result_after | abs | millions }}. My loss is larger because I leave out loyalty and other income, which cannot be tied to a route.
+
+**Why did prices rise?** Fuel got more expensive at all three airlines, and fares also rose at Southwest ({{ fare_rise.WN | change }}) and Alaska ({{ fare_rise.AS | change }}). Frontier lost a competitor too, when [Spirit Airlines shut down on May 2, 2026](https://www.pbs.org/newshour/economy/spirit-airlines-goes-out-of-business-after-34-years-ceases-operations-immediately). Where Spirit had at least 5% of the seats, fares at these three airlines rose {{ spirit[0] | points }} to {{ spirit[1] | points }} percentage points more than elsewhere, after allowing for distance, airline and added seats. That suggests Spirit's exit played a part, but it isn't proof.
+
+It did not help everywhere. {{ lost_most.airline }}'s {{ lost_most.label }} route had the largest fall in estimated profit of any busy route, with its quarterly loss growing from {{ lost_most.profit_before | abs | millions_1 }} to {{ lost_most.profit_after | abs | millions_1 }}. Fares there rose only {{ (lost_most.revenue_per_passenger_after / lost_most.revenue_per_passenger_before - 1) | percent }}, as the other airlines added more seats than Spirit had left behind.
+
+**One caution.** The two sources disagree on how much Frontier's fares rose. Its accounts show an increase of {{ fare_rise.F9 | percent }} per passenger, while the ticket survey shows {{ (f9.survey_fare_after / f9.survey_fare_before - 1) | percent }}. I have used the figure from the accounts, although I could not find the reason for the gap.
+
+## 2. The most profitable routes are not the fullest ones
+
+I ranked the {{ routes.ranked | count }} routes by estimated profit margin, then compared the best fifth with the worst.
+
+| | Best fifth | Middle fifth | Worst fifth |
+|---|---:|---:|---:|
+| Estimated margin | {{ best.margin | percent }} | {{ middle.margin | percent }} | {{ worst.margin | percent }} |
+| Seats filled (*load factor*) | {{ best.load_factor | percent }} | {{ middle.load_factor | percent }} | {{ worst.load_factor | percent }} |
+| Revenue per passenger mile (*yield*) | {{ best.yield | cents }} | {{ middle.yield | cents }} | {{ worst.yield | cents }} |
+| Typical distance, miles | {{ best.median_distance | count }} | {{ middle.median_distance | count }} | {{ worst.median_distance | count }} |
+| Rival airlines between the same cities | {{ "%.1f" | format(best.rivals) }} | {{ "%.1f" | format(middle.rivals) }} | {{ "%.1f" | format(worst.rivals) }} |
+
+![Two scatter charts of {{ routes.ranked | count }} routes. Margin barely changes with the share of seats filled, but climbs steadily with how much a route earns per passenger mile compared with what is normal for its distance.](outputs/charts/route_drivers.png)
+
+**The fare matters most.** Short flights normally earn more per mile, so I compared each route with what its airline usually earns at that distance. Earning more than usual explains about two thirds of the difference between good and bad routes.
+
+**The best routes are not the fullest.** They fill {{ best.load_factor | percent }} of their seats, against {{ middle.load_factor | percent }} for routes in the middle. Cheap seats fill planes, but they bring in less money.
+
+**Competition has a small effect.** Each extra rival goes with fares about {{ drivers.one_more_rival.log_yield.effect | size }} lower and planes slightly fuller, so the two partly cancel out.
+
+**Most routes lose money on paper, but that is not a reason to cut them.** Only {{ routes.profitable | count }} of {{ routes.ranked | count }} cover a full share of every cost, including aircraft and head office. Cutting a route would not make those two go away. Counting only the costs that would stop, such as fuel, crew and landing fees, {{ routes.covering | count }} routes bring in more than they cost. This is called a positive *contribution margin*.
+
+I estimated costs in two ways, and the fare came out on top both times. The two methods disagree on how much distance and full planes matter, so I draw no firm conclusion there ([the numbers](#what-explains-the-difference-in-margins)).
+
+## 3. New routes start near the bottom, and San Diego has the most of them
+
+![Bar chart of the ten routes with the highest estimated margins and the ten with the lowest. The best are led by {{ routes.best[0].label }} at {{ routes.best[0].margin | change }}, the worst by {{ routes.worst[0].label }} at {{ routes.worst[0].margin | change }}.](outputs/charts/best_and_worst_routes.png)
+
+Of the ranked routes, {{ new_routes.routes | count }} are new, meaning they were barely flown, or not flown at all, a year earlier. Their typical margin is {{ new_routes.median_margin | percent }}, against {{ new_routes.median_margin_established | percent }} for established routes. New routes need time to find customers, so a low margin at this stage is not a reason to cut them. The latest launches are missing, because a route needs four quarters of flights to be ranked.
+
+San Diego stands out. It has {{ new_routes.airports[0].routes }} of the {{ new_routes.routes | count }} new routes, and two airlines are growing there at once:
+
+| | Seats added in San Diego | Seats added everywhere | Margin in San Diego | Margin elsewhere |
+|---|---:|---:|---:|---:|
+| Southwest | {{ san.WN.seat_growth_here | change }} | {{ san.WN.seat_growth_everywhere | change }} | {{ san.WN.margin_here | percent }} | {{ san.WN.margin_elsewhere | percent }} |
+| Alaska | {{ san.AS.seat_growth_here | change }} | {{ san.AS.seat_growth_everywhere | change }} | {{ san.AS.margin_here | percent }} | {{ san.AS.margin_elsewhere | percent }} |
+
+New routes are only part of the reason. Without them, San Diego still does worse than the rest of the network ({{ san.WN.established_margin_here | percent }} against {{ san.WN.established_margin_elsewhere | percent }} for Southwest, {{ san.AS.established_margin_here | percent }} against {{ san.AS.established_margin_elsewhere | percent }} for Alaska), and both cost methods agree. For Alaska it looks deliberate: the airline calls San Diego its [fastest-growing hub](https://news.alaskaair.com/destinations/alaska-airlines-adds-13-new-routes/). The question is how long to accept lower margins there.
+
+## 4. San Francisco: half of these airlines' flights ran late
+
+![Line chart of the share of flights arriving 15 or more minutes late each month. San Francisco jumps above 40% twice: in early 2024, when a runway was closed, and from April 2026, when arrivals were cut.](outputs/charts/airport_delays.png)
+
+From {{ reliability.rise_from | month | replace(" 2026", "") }} to {{ period.end }}, {{ sfo.late_after | percent }} of Southwest, Alaska and Frontier flights to or from San Francisco arrived 15 or more minutes late, up from {{ sfo.late_before | percent }} a year earlier. Across all airlines it was {{ sfo.all_airlines_late_after | percent }}, up from {{ sfo.all_airlines_late_before | percent }}.
+
+At the end of March the airport closed two runways for repaving, and the FAA banned side-by-side landings. Together these [cut arrivals from 54 to 36 an hour](https://wtop.com/national/2026/03/faa-reduces-sfo-arrivals-setting-up-delays-amid-runway-work-and-safety-concerns/). The share of delay minutes blamed on the air traffic system rose from {{ sfo.airspace_share_before | percent }} to {{ sfo.airspace_share_after | percent }}. Delays jumped the same way in early 2024, when [another runway was closed](https://airportimprovement.com/article/taxiway-reconstruction-project-improves-safety-at-san-francisco-intl/). The 2026 delays should ease, because the runways [were due back in late September](https://sfist.com/2026/09/17/sfo-runway-repaving-now-set-to-be-completed-early-normal-operations-to-resume/), with a limit of 48 arrivals an hour in clear weather.
+
+Across their networks, Frontier runs late most often ({{ punctual[("F9", "latest 12 months")].late_share | percent }} of flights), then Southwest ({{ punctual[("WN", "latest 12 months")].late_share | percent }}, up from {{ punctual[("WN", "year before")].late_share | percent }}) and Alaska ({{ punctual[("AS", "latest 12 months")].late_share | percent }}). Of their busier airports, New York LaGuardia cancels the most, at {{ reliability.most_cancelled_airport.cancelled_share | percent(1) }} of their flights.
+
+I could not tell whether late routes earn less. They tend to be fuller (correlation {{ late.load_factor.r | correlation }}). One cost method says they earn slightly less ({{ late.margin.r | correlation }}), and the other shows almost no link ({{ late.margin_top_down.r | correlation }}).
+
+## 5. The drop in Canada–US flying came from Canadians, not Americans
+
+![Two line charts for July to September of 2024, 2025 and 2026. Left: passengers on US airlines rise while Air Canada dips and WestJet falls. Right: US residents flying into Canada rise while Canadian residents flying home from the US fall.](outputs/charts/canada_us.png)
+
+This section counts every airline, including Canadian ones. Comparing July to September each year, passengers fell {{ ca_total[canada.before].growth | size }} in {{ canada.before[:4] }}, then recovered {{ ca_total[canada.after].growth | size }} in {{ canada.after[:4] }}.
+
+- **Who stopped flying:** Canadians. The number of Canadian residents flying home from the US fell {{ canada.border.canadians_returning.first | size }}, then recovered {{ canada.border.canadians_returning.second | size }}. The number of US residents flying into Canada rose {{ canada.border.americans_arriving.first | size }}, then {{ canada.border.americans_arriving.second | size }}.
+- **Which airlines felt it:** US airlines grew in both years. Air Canada fell {{ ca[("Air Canada", canada.before)].growth | size }}, then recovered {{ ca[("Air Canada", canada.after)].growth | size }}. WestJet shrank {{ ca[("WestJet", canada.before)].growth | size }}, then another {{ ca[("WestJet", canada.after)].growth | size }}.
+- **Vancouver:** airlines cut {{ yvr.seat_growth | size }} of the seats in {{ canada.after[:4] }} but lost only {{ yvr.growth | size }} of the passengers, so planes were {{ yvr.load_factor_after | percent }} full.
+
+The US and Canadian governments count this traffic separately, and their yearly totals agree within {{ canada.statcan_total_gap | percent(1) }}. I don't estimate profit here, because there is no public data on Canadian airlines' costs or on cross-border fares.
+
+## 6. Forecast: better than repeating last year, but not everywhere
+
+![Line chart of the average forecast miss in seven quarters. {% set q = forecast.by_quarter %}My forecast misses by {{ q | map(attribute="method") | min | percent }} to {{ q | map(attribute="method") | max | percent }}, "same month last year" by {{ q | map(attribute="baseline") | min | percent }} to {{ q | map(attribute="baseline") | max | percent }}.](outputs/charts/forecast_test.png)
+
+The easiest forecast is "the same as this month last year", and it is hard to beat. I tested it against three other methods on {{ forecast.routes_tested }} busy routes. Each forecast used only the months before it. I picked the method using {{ forecast.choose_on[0][:4] }}, then scored it on {{ forecast.score_on[0][:4] }}. The winner averages three guesses: last year, last year adjusted for recent growth, and *exponential smoothing* (a standard method that learns the trend and the yearly pattern).
+
+| Average miss, {{ forecast.choose_on[0] | quarter }} to {{ forecast.score_on[-1] | quarter }} | My forecast | Same month last year |
+|---|---:|---:|
+{% for m in forecast.by_market | sort(attribute="method") %}
+| {{ market_names[m.market] }} | {{ m.method | percent(1) }} | {{ m.baseline | percent(1) }} |
+{% endfor %}
+| **All routes, 2026 only (the fair test)** | **{{ mine.wape | percent(1) }}** | **{{ repeat.wape | percent(1) }}** |
+
+It does not win everywhere: in {{ forecast.score_on[0][:4] }}, repeating last year was still the better guess on {{ forecast.routes_where_baseline_wins }} of the {{ forecast.routes_tested }} routes.
+
+![Eight small line charts with monthly passengers and the forecast for {{ forecast.quarter | quarter_months }}, each with a shaded likely range.](outputs/charts/forecast_routes.png)
+
+| Forecast for {{ forecast.quarter | quarter_months }} | Airline | Passengers | Same quarter last year | Usual miss | Miss repeating last year |
+|---|---|---:|---:|---:|---:|
+{% for r in forecast.routes %}
+| {{ r.label }} | {{ "All" if r.market == "Canada-US" else r.market_name }} | {{ r.quarter_forecast | count }} | {{ r.quarter_last_year | count }} | {{ r.wape | percent }} | {{ r.baseline_wape | percent }} |
+{% endfor %}
+
+Both miss columns cover all {{ forecast.by_quarter | length }} quarters tested.
+
+The forecast has two weak spots. It does not know the airlines' planned schedules, and it builds on November 2025, an unusual month because the [government shutdown forced flight cuts](https://www.npr.org/2025/11/16/g-s1-98067/faa-lifts-restrictions-flights). The real figures come out about three months after the quarter ends, and I will score this forecast then.
+
+## How the estimates work
+
+### Revenue
+
+For each route and quarter:
+
+1. Take the average fare from DB1C, the government's 40% sample of tickets. Leave out tax, and tickets bought with points. Split connecting fares between flights by distance.
+2. Multiply by the number of passengers from T-100, the government's count of everyone who flew.
+3. Scale all of an airline's routes by the same amount, so the total equals the ticket revenue in its accounts (Form 41).
+4. Add bag and change fees, spread evenly across passengers.
+
+### Costs
+
+These also come from Form 41, where airlines report each type of cost as one total for all domestic flying. I share each total out across routes by what drives it:
+
+| Cost | Shared out by |
+|---|---|
+| Fuel, pilots, maintenance, aircraft rent and depreciation | Hours flown, at the hourly cost of that aircraft type |
+| Flight attendants | Hours flown × seats |
+| Landing fees and aircraft servicing | Flights |
+| Passenger handling, food | Passengers |
+| Reservations, sales, advertising | Revenue |
+| Administration and other overhead | Seat miles |
+
+### Cross-check
+
+I also costed every route with a much simpler rule: cost per seat mile falls with the square root of distance. The two methods rank Southwest's and Frontier's routes very similarly (rank correlation {{ "%.2f" | format(by_code.WN.method_rank_correlation) }} for both), and Alaska's less so ({{ "%.2f" | format(by_code.AS.method_rank_correlation) }}). I only list a route among the best or worst if both methods agree, and if it stays there when connecting fares are split a different way.
+
+### Which routes are ranked
+
+A route is ranked if it had at least {{ rules.min_departures }} flights, {{ rules.min_passengers | count }} passengers and {{ rules.min_fare_sample }} surveyed paying passengers in the year, with flights in all {{ rules.min_quarters }} quarters. Ranked routes bring in {{ routes.ranked_revenue_share | percent }} of the three airlines' ticket and fee revenue.
+
+### What explains the difference in margins
+
+These are the numbers behind section 2:
+
+| Share of the difference explained by | Main cost method | Simpler cost method |
+|---|---:|---:|
+{% for text, key in [("Fare, compared with normal for the distance", "fare_for_distance"), ("Distance", "distance"), ("Which airline it is", "airline"), ("How full the planes are", "load_factor"), ("Everything else", "unit_cost")] %}
+| {{ text }} | {{ drivers.split[key] | percent }} | {{ drivers.split_top_down[key] | percent }} |
+{% endfor %}
+
+The shares come from splitting log(revenue ÷ cost) into parts. Each share is that part's covariance with the total, so they add up to 100%, and a small negative share means that part pulled slightly the other way. The figures on rivals (fares {{ drivers.one_more_rival.log_yield.effect | size(1) }} lower and planes {{ drivers.one_more_rival.load_factor.effect | points }} points fuller for each one) and on Spirit are regression coefficients with distance and airline held constant, and seat growth too for Spirit. Their 95% ranges are in [`results.json`](outputs/results.json).
+
+### Reconciliation
+
+This table includes the income and costs I don't put on any route, and ends at the totals each airline filed ({{ period.text }}, $ millions, rounded):
+
+| | {{ reconciliation | map(attribute="name") | join(" | ") }} |
+|---|{{ "---:|" * (reconciliation | length) }}
+{% for text, key in [("Tickets and fees on the routes analysed", "route_revenue"), ("Loyalty programs and other income", "loyalty_and_other"), ("Regional partners and related services", "regional_revenue"), ("Cargo, flights to Canada and the rest", "other_revenue"), ("**Reported domestic revenue**", "reported_revenue"), ("Costs put on the routes analysed", "route_cost"), ("Regional partners and related services", "regional_cost"), ("Charters, freighters and flights to Canada", "other_flying_cost"), ("Left over from using fleet-wide hourly costs", "split_difference"), ("**Reported domestic operating cost**", "reported_cost")] %}
+| {{ text }} |{% for a in reconciliation %} {{ "**" if text[0] == "*" }}{{ (a[key] / 1e6) | count }}{{ "**" if text[0] == "*" }} |{% endfor %}
+
+{% endfor %}
+
+## Data checks
+
+{{ quality.total }} automated checks run on every refresh. They look for missing months, duplicates, impossible values, and sources that disagree with each other. A new problem stops the refresh. This time {{ quality.passed }} checks passed and {{ quality.explained }} found problems I had already looked into. These would have changed the results:
+
+{% for issue in quality.issues if issue.highlight %}
+- {{ issue.title }}. {{ issue.effect }}
+{% endfor %}
+
+[All checks and what they found](docs/data_quality.md)
+
+## Limits
+
+- Nobody outside the airlines knows a route's true profit. Trust the ranking more than any single margin, and trust comparisons within one airline more than between airlines, because airlines book loyalty income differently.
+- Loyalty and cargo income is left out, which makes all three airlines look worse than they are.
+- Regional flights are left out, such as those SkyWest and Horizon fly for Alaska. Airlines report their cost as one payment, not by route.
+- There is no single right way to split a connecting fare between flights. I dropped {{ routes.dropped_by_split_rule }} routes ({{ routes.dropped_revenue_share | percent }} of revenue) whose margin moved more than {{ (100 * rules.max_split_sensitivity) | count }} points when I split it differently.
+- Fares only go back to {{ period.fares_start }}, when the government started the 40% sample, so only one year-on-year comparison is possible so far.
+- Alaska and Hawaiian count as one airline throughout, although they only started reporting together in 2026.
+- Routes differ in many ways, so the findings on Spirit, delays and competition do not prove what caused what.
+
+## Run it yourself
+
+You need [uv](https://docs.astral.sh/uv/). It installs Python and everything else.
+
+```
+uv run refresh --sample   # one quarter, about 0.7 GB to download, writes to outputs/sample
+uv run refresh            # everything, about 9 GB to download the first time
+uv run pytest             # tests, on synthetic data
+```
+
+`uv run refresh` downloads what is missing, loads it into DuckDB, runs the SQL, checks the data and tests that the findings still hold. Then it rewrites the report, charts, dashboard files and Excel model. After the first download this takes about a minute. Only summaries are kept, about 0.6 GB. To move the report forward a quarter, follow the steps at the top of `config/settings.toml`.
+
+| Folder | What is in it |
+|---|---|
+| `sql/` | The calculations, run in number order: cleaning, traffic, revenue, costs, profit, competition, reliability, variance, Canada |
+| `src/airline_routes/` | Downloaders, data checks, statistics, forecast, charts, report |
+| `tests/` | Tests of the SQL, the checks and the report |
+| `config/` | Settings and the list of known data problems |
+| `docs/` | What the data checks found |
+| `outputs/` | Charts, dashboard files, `results.json` and [an Excel model](outputs/excel/route_pnl_model.xlsx) of any single route, with a fuel price and load factor sensitivity table |
+
+**Sources:** US Bureau of Transportation Statistics (T-100 traffic, DB1C tickets, On-Time Performance, Form 41 financials) and Statistics Canada (tables 23-10-0253 and 24-10-0053). In all, {{ (period.tickets / 1e6) | count }} million surveyed tickets and {{ (period.flights / 1e6) | count }} million flight records.

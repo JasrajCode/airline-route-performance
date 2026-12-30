@@ -1,0 +1,37 @@
+[project]
+name = "airline-routes"
+version = "0.1.0"
+description = "Estimated route profitability, reliability and demand for US airlines, from public data"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=1.2",
+    "jinja2>=3.1",
+    "matplotlib>=3.9",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "pyarrow>=18",
+    "requests>=2.32",
+    "statsmodels>=0.14.4",
+    "xlsxwriter>=3.2",
+]
+
+[project.scripts]
+refresh = "airline_routes.cli:main"
+
+[dependency-groups]
+dev = ["openpyxl>=3.1", "pytest>=8.3", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/airline_routes"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["warehouse: needs the built DuckDB warehouse (skipped when it does not exist)"]
+
+[tool.ruff]
+line-length = 130

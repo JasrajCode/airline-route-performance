@@ -1,0 +1,25 @@
+Airline,Order,Step,Bar start,Amount,Type
+Alaska,0,Year before,0.0,-66583982.0,Total
+Alaska,1,More or fewer passengers,-66583982.0,-24680212.0,Takes away
+Alaska,2,Prices,-91264193.0,449592481.0,Adds
+Alaska,3,More or less flying,358328288.0,-48558142.0,Takes away
+Alaska,4,Fuel price,309770146.0,-340927968.0,Takes away
+Alaska,5,Aircraft rent and depreciation,-31157822.0,-7339602.0,Takes away
+Alaska,6,Other costs,-38497424.0,-117041457.0,Takes away
+Alaska,7,Latest quarter,0.0,-155538882.0,Total
+Frontier,0,Year before,0.0,-150110815.0,Total
+Frontier,1,More or fewer passengers,-150110815.0,122112121.0,Adds
+Frontier,2,Prices,-27998695.0,322766899.0,Adds
+Frontier,3,More or less flying,294768205.0,-180720223.0,Takes away
+Frontier,4,Fuel price,114047981.0,-143416107.0,Takes away
+Frontier,5,Aircraft rent and depreciation,-29368126.0,-111447194.0,Takes away
+Frontier,6,Other costs,-140815321.0,-58686716.0,Takes away
+Frontier,7,Latest quarter,0.0,-199502036.0,Total
+Southwest,0,Year before,0.0,-931154603.0,Total
+Southwest,1,More or fewer passengers,-931154603.0,-24139343.0,Takes away
+Southwest,2,Prices,-955293946.0,1209926343.0,Adds
+Southwest,3,More or less flying,254632397.0,15682283.0,Adds
+Southwest,4,Fuel price,270314680.0,-799141436.0,Takes away
+Southwest,5,Aircraft rent and depreciation,-528826755.0,17646070.0,Adds
+Southwest,6,Other costs,-511180686.0,-316767678.0,Takes away
+Southwest,7,Latest quarter,0.0,-827948363.0,Total

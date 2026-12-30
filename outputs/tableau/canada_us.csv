@@ -1,0 +1,844 @@
+Quarter start,Airline group,Canadian airport,City,Flights,Seats,Passengers,Data
+2023-01-01,Air Canada,YEG,"Edmonton, Canada",179.0,13604.0,11857.0,Complete
+2023-01-01,Air Canada,YHZ,"Halifax, Canada",476.0,46898.0,38937.0,Complete
+2023-01-01,Air Canada,YKF,"Kitchener, Canada",1.0,169.0,158.0,Complete
+2023-01-01,Air Canada,YOW,"Ottawa, Canada",837.0,79286.0,63864.0,Complete
+2023-01-01,Air Canada,YQB,"Quebec, Canada",231.0,31628.0,27082.0,Complete
+2023-01-01,Air Canada,YUL,"Montreal, Canada",7317.0,834777.0,666868.0,Complete
+2023-01-01,Air Canada,YVR,"Vancouver, Canada",5527.0,732599.0,596703.0,Complete
+2023-01-01,Air Canada,YXU,"London, Canada",2.0,386.0,378.0,Complete
+2023-01-01,Air Canada,YYC,"Calgary, Canada",448.0,67255.0,50924.0,Complete
+2023-01-01,Air Canada,YYZ,"Toronto, Canada",15811.0,1907988.0,1534018.0,Complete
+2023-01-01,Other Canadian,YEG,"Edmonton, Canada",334.0,63081.0,37306.0,Complete
+2023-01-01,Other Canadian,YHZ,"Halifax, Canada",19.0,3591.0,3202.0,Complete
+2023-01-01,Other Canadian,YKF,"Kitchener, Canada",153.0,28695.0,20081.0,Complete
+2023-01-01,Other Canadian,YMM,"Fort McMurray, Canada",45.0,8505.0,1530.0,Complete
+2023-01-01,Other Canadian,YOW,"Ottawa, Canada",199.0,37594.0,28286.0,Complete
+2023-01-01,Other Canadian,YQB,"Quebec, Canada",156.0,31044.0,27183.0,Complete
+2023-01-01,Other Canadian,YQG,"Windsor, Canada",22.0,4158.0,1099.0,Complete
+2023-01-01,Other Canadian,YQM,"Moncton, Canada",14.0,2646.0,2230.0,Complete
+2023-01-01,Other Canadian,YUL,"Montreal, Canada",382.0,76782.0,65870.0,Complete
+2023-01-01,Other Canadian,YVR,"Vancouver, Canada",387.0,72990.0,51636.0,Complete
+2023-01-01,Other Canadian,YXS,"Prince George, Canada",21.0,3966.0,1219.0,Complete
+2023-01-01,Other Canadian,YXU,"London, Canada",25.0,4725.0,2438.0,Complete
+2023-01-01,Other Canadian,YYC,"Calgary, Canada",136.0,25704.0,15250.0,Complete
+2023-01-01,Other Canadian,YYZ,"Toronto, Canada",803.0,154373.0,120501.0,Complete
+2023-01-01,Other foreign,CXH,"Vancouver, Canada",252.0,2278.0,679.0,Complete
+2023-01-01,Other foreign,YUL,"Montreal, Canada",2.0,630.0,585.0,Complete
+2023-01-01,Other foreign,YVR,"Vancouver, Canada",12.0,3690.0,2962.0,Complete
+2023-01-01,Other foreign,YYC,"Calgary, Canada",1.0,119.0,89.0,Complete
+2023-01-01,Other foreign,YYR,"Goose Bay, Canada",2.0,600.0,0.0,Complete
+2023-01-01,Other foreign,YYT,"St. John's, Canada",1.0,280.0,255.0,Complete
+2023-01-01,Other foreign,YYZ,"Toronto, Canada",3.0,881.0,582.0,Complete
+2023-01-01,Porter,YOW,"Ottawa, Canada",27.0,1998.0,617.0,Complete
+2023-01-01,Porter,YTZ,"Toronto, Canada",2545.0,188330.0,133437.0,Complete
+2023-01-01,US airlines,YEG,"Edmonton, Canada",308.0,23395.0,21482.0,Complete
+2023-01-01,US airlines,YHZ,"Halifax, Canada",5.0,750.0,473.0,Complete
+2023-01-01,US airlines,YLW,"Kelowna, Canada",158.0,12008.0,10061.0,Complete
+2023-01-01,US airlines,YOW,"Ottawa, Canada",810.0,50218.0,44468.0,Complete
+2023-01-01,US airlines,YQB,"Quebec, Canada",344.0,25028.0,20261.0,Complete
+2023-01-01,US airlines,YUL,"Montreal, Canada",4772.0,377526.0,286375.0,Complete
+2023-01-01,US airlines,YVR,"Vancouver, Canada",3892.0,457911.0,379492.0,Complete
+2023-01-01,US airlines,YWG,"Winnipeg, Canada",217.0,31910.0,28273.0,Complete
+2023-01-01,US airlines,YWH,"Victoria, Canada",423.0,3394.0,2040.0,Complete
+2023-01-01,US airlines,YYC,"Calgary, Canada",1639.0,219598.0,192846.0,Complete
+2023-01-01,US airlines,YYJ,"Victoria, Canada",144.0,10944.0,9423.0,Complete
+2023-01-01,US airlines,YYR,"Goose Bay, Canada",1.0,306.0,95.0,Complete
+2023-01-01,US airlines,YYT,"St. John's, Canada",2.0,608.0,0.0,Complete
+2023-01-01,US airlines,YYZ,"Toronto, Canada",11844.0,997740.0,756834.0,Complete
+2023-01-01,WestJet,YEG,"Edmonton, Canada",1001.0,161327.0,133633.0,Complete
+2023-01-01,WestJet,YHM,"Hamilton, Canada",312.0,58968.0,49496.0,Complete
+2023-01-01,WestJet,YHZ,"Halifax, Canada",29.0,4962.0,4680.0,Complete
+2023-01-01,WestJet,YLW,"Kelowna, Canada",22.0,3576.0,2972.0,Complete
+2023-01-01,WestJet,YOW,"Ottawa, Canada",74.0,10608.0,9826.0,Complete
+2023-01-01,WestJet,YQR,"Regina, Canada",120.0,18024.0,16042.0,Complete
+2023-01-01,WestJet,YUL,"Montreal, Canada",22.0,4158.0,3460.0,Complete
+2023-01-01,WestJet,YVR,"Vancouver, Canada",2095.0,354162.0,301479.0,Complete
+2023-01-01,WestJet,YWG,"Winnipeg, Canada",409.0,67581.0,58470.0,Complete
+2023-01-01,WestJet,YXE,"Saskatoon, Canada",94.0,16356.0,14220.0,Complete
+2023-01-01,WestJet,YXU,"London, Canada",46.0,8694.0,6069.0,Complete
+2023-01-01,WestJet,YYC,"Calgary, Canada",3380.0,517803.0,463373.0,Complete
+2023-01-01,WestJet,YYT,"St. John's, Canada",24.0,3712.0,3258.0,Complete
+2023-01-01,WestJet,YYZ,"Toronto, Canada",2252.0,361871.0,310344.0,Complete
+2023-04-01,Air Canada,YEG,"Edmonton, Canada",177.0,13452.0,11492.0,Complete
+2023-04-01,Air Canada,YHZ,"Halifax, Canada",402.0,35542.0,32106.0,Complete
+2023-04-01,Air Canada,YOW,"Ottawa, Canada",467.0,36457.0,26463.0,Complete
+2023-04-01,Air Canada,YQB,"Quebec, Canada",57.0,7832.0,6569.0,Complete
+2023-04-01,Air Canada,YUL,"Montreal, Canada",8361.0,932162.0,769147.0,Complete
+2023-04-01,Air Canada,YVR,"Vancouver, Canada",5708.0,724021.0,621430.0,Complete
+2023-04-01,Air Canada,YYC,"Calgary, Canada",371.0,60192.0,47532.0,Complete
+2023-04-01,Air Canada,YYG,"Charlottetown, Canada",1.0,76.0,73.0,Complete
+2023-04-01,Air Canada,YYZ,"Toronto, Canada",17716.0,2006541.0,1723872.0,Complete
+2023-04-01,Other Canadian,YEG,"Edmonton, Canada",196.0,36945.0,27472.0,Complete
+2023-04-01,Other Canadian,YHZ,"Halifax, Canada",28.0,5332.0,4212.0,Complete
+2023-04-01,Other Canadian,YKF,"Kitchener, Canada",28.0,5274.0,3205.0,Complete
+2023-04-01,Other Canadian,YOW,"Ottawa, Canada",83.0,15687.0,10885.0,Complete
+2023-04-01,Other Canadian,YQB,"Quebec, Canada",74.0,14726.0,11813.0,Complete
+2023-04-01,Other Canadian,YQM,"Moncton, Canada",13.0,2517.0,1954.0,Complete
+2023-04-01,Other Canadian,YUL,"Montreal, Canada",383.0,77415.0,61370.0,Complete
+2023-04-01,Other Canadian,YVR,"Vancouver, Canada",326.0,61521.0,51176.0,Complete
+2023-04-01,Other Canadian,YYC,"Calgary, Canada",316.0,59724.0,34293.0,Complete
+2023-04-01,Other Canadian,YYZ,"Toronto, Canada",679.0,130897.0,105287.0,Complete
+2023-04-01,Other foreign,CXH,"Vancouver, Canada",126.0,1134.0,527.0,Complete
+2023-04-01,Other foreign,YWG,"Winnipeg, Canada",1.0,256.0,245.0,Complete
+2023-04-01,Other foreign,YYC,"Calgary, Canada",1.0,349.0,0.0,Complete
+2023-04-01,Other foreign,YYR,"Goose Bay, Canada",2.0,635.0,200.0,Complete
+2023-04-01,Other foreign,YYT,"St. John's, Canada",3.0,887.0,808.0,Complete
+2023-04-01,Porter,YOW,"Ottawa, Canada",493.0,36482.0,21298.0,Complete
+2023-04-01,Porter,YTZ,"Toronto, Canada",3167.0,234358.0,185718.0,Complete
+2023-04-01,US airlines,YEG,"Edmonton, Canada",542.0,40994.0,36021.0,Complete
+2023-04-01,US airlines,YHZ,"Halifax, Canada",77.0,9120.0,7951.0,Complete
+2023-04-01,US airlines,YIG,"Big Bay Marina, Canada",4.0,27.0,22.0,Complete
+2023-04-01,US airlines,YJT,"Stephenville, Canada",3.0,918.0,883.0,Complete
+2023-04-01,US airlines,YLW,"Kelowna, Canada",24.0,1824.0,1289.0,Complete
+2023-04-01,US airlines,YOW,"Ottawa, Canada",1117.0,69834.0,61449.0,Complete
+2023-04-01,US airlines,YQA,"Muskoka, Canada",2.0,100.0,0.0,Complete
+2023-04-01,US airlines,YQB,"Quebec, Canada",522.0,36556.0,29961.0,Complete
+2023-04-01,US airlines,YQX,"Gander, Canada",1.0,214.0,185.0,Complete
+2023-04-01,US airlines,YUL,"Montreal, Canada",5586.0,437389.0,357073.0,Complete
+2023-04-01,US airlines,YVR,"Vancouver, Canada",5013.0,601518.0,530514.0,Complete
+2023-04-01,US airlines,YWG,"Winnipeg, Canada",329.0,44766.0,39745.0,Complete
+2023-04-01,US airlines,YWH,"Victoria, Canada",793.0,6699.0,4444.0,Complete
+2023-04-01,US airlines,YYC,"Calgary, Canada",2495.0,323920.0,278777.0,Complete
+2023-04-01,US airlines,YYJ,"Victoria, Canada",310.0,16225.0,13587.0,Complete
+2023-04-01,US airlines,YYR,"Goose Bay, Canada",1.0,176.0,147.0,Complete
+2023-04-01,US airlines,YYT,"St. John's, Canada",4.0,1068.0,748.0,Complete
+2023-04-01,US airlines,YYZ,"Toronto, Canada",12277.0,1051790.0,903626.0,Complete
+2023-04-01,US airlines,ZNA,"Nanaimo, Canada",76.0,591.0,342.0,Complete
+2023-04-01,WestJet,YEG,"Edmonton, Canada",756.0,118962.0,101995.0,Complete
+2023-04-01,WestJet,YHM,"Hamilton, Canada",194.0,36666.0,29208.0,Complete
+2023-04-01,WestJet,YHZ,"Halifax, Canada",12.0,2088.0,1963.0,Complete
+2023-04-01,WestJet,YLW,"Kelowna, Canada",8.0,1224.0,1005.0,Complete
+2023-04-01,WestJet,YOW,"Ottawa, Canada",23.0,3202.0,2472.0,Complete
+2023-04-01,WestJet,YQR,"Regina, Canada",36.0,5676.0,5033.0,Complete
+2023-04-01,WestJet,YVR,"Vancouver, Canada",1716.0,290202.0,259363.0,Complete
+2023-04-01,WestJet,YWG,"Winnipeg, Canada",206.0,34542.0,27675.0,Complete
+2023-04-01,WestJet,YXE,"Saskatoon, Canada",38.0,6024.0,5224.0,Complete
+2023-04-01,WestJet,YYC,"Calgary, Canada",3850.0,597048.0,526982.0,Complete
+2023-04-01,WestJet,YYT,"St. John's, Canada",18.0,3132.0,2985.0,Complete
+2023-04-01,WestJet,YYZ,"Toronto, Canada",1735.0,289814.0,259701.0,Complete
+2023-07-01,Air Canada,YEG,"Edmonton, Canada",183.0,13908.0,12295.0,Complete
+2023-07-01,Air Canada,YHM,"Hamilton, Canada",3.0,464.0,426.0,Complete
+2023-07-01,Air Canada,YHZ,"Halifax, Canada",350.0,27300.0,24152.0,Complete
+2023-07-01,Air Canada,YOW,"Ottawa, Canada",348.0,20413.0,15993.0,Complete
+2023-07-01,Air Canada,YQB,"Quebec, Canada",2.0,126.0,112.0,Complete
+2023-07-01,Air Canada,YUL,"Montreal, Canada",8823.0,987737.0,819773.0,Complete
+2023-07-01,Air Canada,YVR,"Vancouver, Canada",6312.0,812869.0,698403.0,Complete
+2023-07-01,Air Canada,YXU,"London, Canada",1.0,169.0,161.0,Complete
+2023-07-01,Air Canada,YYC,"Calgary, Canada",364.0,61516.0,55369.0,Complete
+2023-07-01,Air Canada,YYZ,"Toronto, Canada",18049.0,2037997.0,1732164.0,Complete
+2023-07-01,Other Canadian,YEG,"Edmonton, Canada",94.0,17724.0,13891.0,Complete
+2023-07-01,Other Canadian,YQB,"Quebec, Canada",29.0,5759.0,4589.0,Complete
+2023-07-01,Other Canadian,YUL,"Montreal, Canada",478.0,95294.0,74302.0,Complete
+2023-07-01,Other Canadian,YVR,"Vancouver, Canada",290.0,54672.0,45247.0,Complete
+2023-07-01,Other Canadian,YYC,"Calgary, Canada",230.0,43470.0,24920.0,Complete
+2023-07-01,Other Canadian,YYZ,"Toronto, Canada",510.0,97750.0,78981.0,Complete
+2023-07-01,Other foreign,CXH,"Vancouver, Canada",132.0,1188.0,806.0,Complete
+2023-07-01,Other foreign,YYC,"Calgary, Canada",1.0,283.0,283.0,Complete
+2023-07-01,Other foreign,YYZ,"Toronto, Canada",1.0,300.0,0.0,Complete
+2023-07-01,Porter,YOW,"Ottawa, Canada",492.0,36408.0,25523.0,Complete
+2023-07-01,Porter,YTZ,"Toronto, Canada",3061.0,226514.0,188864.0,Complete
+2023-07-01,US airlines,BC5,"Dent Island, Canada",14.0,124.0,31.0,Complete
+2023-07-01,US airlines,BC7,"Sonora Island, Canada",2.0,16.0,10.0,Complete
+2023-07-01,US airlines,YDS,"Desolation Sound, Canada",1.0,10.0,3.0,Complete
+2023-07-01,US airlines,YEG,"Edmonton, Canada",554.0,41895.0,38479.0,Complete
+2023-07-01,US airlines,YGE,"Gorge Harbor, Canada",2.0,20.0,5.0,Complete
+2023-07-01,US airlines,YHZ,"Halifax, Canada",236.0,27781.0,26063.0,Complete
+2023-07-01,US airlines,YIG,"Big Bay Marina, Canada",2.0,13.0,10.0,Complete
+2023-07-01,US airlines,YOW,"Ottawa, Canada",1212.0,79272.0,71932.0,Complete
+2023-07-01,US airlines,YQB,"Quebec, Canada",811.0,54008.0,46621.0,Complete
+2023-07-01,US airlines,YQX,"Gander, Canada",10.0,2594.0,1345.0,Complete
+2023-07-01,US airlines,YR1,"Refuge Cove, Canada",2.0,20.0,12.0,Complete
+2023-07-01,US airlines,YUL,"Montreal, Canada",5708.0,454425.0,393844.0,Complete
+2023-07-01,US airlines,YVR,"Vancouver, Canada",6649.0,838460.0,750775.0,Complete
+2023-07-01,US airlines,YWG,"Winnipeg, Canada",346.0,53483.0,48145.0,Complete
+2023-07-01,US airlines,YWH,"Victoria, Canada",1094.0,9424.0,7057.0,Complete
+2023-07-01,US airlines,YYC,"Calgary, Canada",2964.0,422024.0,384491.0,Complete
+2023-07-01,US airlines,YYJ,"Victoria, Canada",623.0,26701.0,22428.0,Complete
+2023-07-01,US airlines,YYT,"St. John's, Canada",3.0,844.0,698.0,Complete
+2023-07-01,US airlines,YYZ,"Toronto, Canada",12284.0,1089819.0,974714.0,Complete
+2023-07-01,US airlines,ZNA,"Nanaimo, Canada",429.0,3688.0,2889.0,Complete
+2023-07-01,WestJet,YEG,"Edmonton, Canada",723.0,105768.0,96354.0,Complete
+2023-07-01,WestJet,YHM,"Hamilton, Canada",34.0,6426.0,5594.0,Complete
+2023-07-01,WestJet,YVR,"Vancouver, Canada",1687.0,285118.0,254454.0,Complete
+2023-07-01,WestJet,YWG,"Winnipeg, Canada",166.0,27372.0,23600.0,Complete
+2023-07-01,WestJet,YXE,"Saskatoon, Canada",78.0,10296.0,8621.0,Complete
+2023-07-01,WestJet,YYC,"Calgary, Canada",4561.0,696690.0,633110.0,Complete
+2023-07-01,WestJet,YYZ,"Toronto, Canada",1352.0,228246.0,214351.0,Complete
+2023-10-01,Air Canada,YDF,"Deer Lake, Canada",1.0,78.0,59.0,Complete
+2023-10-01,Air Canada,YEG,"Edmonton, Canada",181.0,13756.0,11588.0,Complete
+2023-10-01,Air Canada,YHZ,"Halifax, Canada",444.0,39794.0,31690.0,Complete
+2023-10-01,Air Canada,YOW,"Ottawa, Canada",488.0,35730.0,26682.0,Complete
+2023-10-01,Air Canada,YUL,"Montreal, Canada",7758.0,918006.0,711059.0,Complete
+2023-10-01,Air Canada,YVR,"Vancouver, Canada",6149.0,864376.0,665470.0,Complete
+2023-10-01,Air Canada,YWG,"Winnipeg, Canada",1.0,137.0,0.0,Complete
+2023-10-01,Air Canada,YYC,"Calgary, Canada",238.0,37416.0,28712.0,Complete
+2023-10-01,Air Canada,YYZ,"Toronto, Canada",17839.0,2157668.0,1670724.0,Complete
+2023-10-01,Other Canadian,YEG,"Edmonton, Canada",112.0,21156.0,15993.0,Complete
+2023-10-01,Other Canadian,YHZ,"Halifax, Canada",12.0,2268.0,1767.0,Complete
+2023-10-01,Other Canadian,YKF,"Kitchener, Canada",113.0,21240.0,13262.0,Complete
+2023-10-01,Other Canadian,YOW,"Ottawa, Canada",148.0,27957.0,17880.0,Complete
+2023-10-01,Other Canadian,YQB,"Quebec, Canada",118.0,23482.0,19496.0,Complete
+2023-10-01,Other Canadian,YUL,"Montreal, Canada",693.0,135731.0,92522.0,Complete
+2023-10-01,Other Canadian,YVR,"Vancouver, Canada",292.0,55146.0,44381.0,Complete
+2023-10-01,Other Canadian,YYC,"Calgary, Canada",387.0,73113.0,38878.0,Complete
+2023-10-01,Other Canadian,YYZ,"Toronto, Canada",943.0,178505.0,122340.0,Complete
+2023-10-01,Other foreign,CXH,"Vancouver, Canada",165.0,1462.0,588.0,Complete
+2023-10-01,Other foreign,YQX,"Gander, Canada",1.0,281.0,190.0,Complete
+2023-10-01,Other foreign,YUL,"Montreal, Canada",2.0,562.0,537.0,Complete
+2023-10-01,Other foreign,YVR,"Vancouver, Canada",1.0,334.0,275.0,Complete
+2023-10-01,Other foreign,YYT,"St. John's, Canada",1.0,331.0,329.0,Complete
+2023-10-01,Other foreign,YYZ,"Toronto, Canada",1.0,279.0,246.0,Complete
+2023-10-01,Porter,YOW,"Ottawa, Canada",691.0,53978.0,37942.0,Complete
+2023-10-01,Porter,YTZ,"Toronto, Canada",2942.0,217708.0,168435.0,Complete
+2023-10-01,Porter,YYZ,"Toronto, Canada",433.0,40081.0,39416.0,Complete
+2023-10-01,US airlines,YEG,"Edmonton, Canada",549.0,41664.0,37587.0,Complete
+2023-10-01,US airlines,YHZ,"Halifax, Canada",73.0,9757.0,9008.0,Complete
+2023-10-01,US airlines,YLW,"Kelowna, Canada",36.0,2736.0,2142.0,Complete
+2023-10-01,US airlines,YOW,"Ottawa, Canada",1257.0,82788.0,73432.0,Complete
+2023-10-01,US airlines,YQB,"Quebec, Canada",578.0,40670.0,33289.0,Complete
+2023-10-01,US airlines,YQX,"Gander, Canada",1.0,281.0,271.0,Complete
+2023-10-01,US airlines,YUL,"Montreal, Canada",5224.0,418513.0,339553.0,Complete
+2023-10-01,US airlines,YVR,"Vancouver, Canada",4425.0,532338.0,433075.0,Complete
+2023-10-01,US airlines,YWG,"Winnipeg, Canada",312.0,43538.0,37913.0,Complete
+2023-10-01,US airlines,YWH,"Victoria, Canada",457.0,3781.0,2449.0,Complete
+2023-10-01,US airlines,YYC,"Calgary, Canada",2463.0,325197.0,278770.0,Complete
+2023-10-01,US airlines,YYJ,"Victoria, Canada",536.0,27842.0,22254.0,Complete
+2023-10-01,US airlines,YYR,"Goose Bay, Canada",1.0,282.0,0.0,Complete
+2023-10-01,US airlines,YYT,"St. John's, Canada",1.0,285.0,264.0,Complete
+2023-10-01,US airlines,YYZ,"Toronto, Canada",12572.0,1093570.0,903345.0,Complete
+2023-10-01,WestJet,YEG,"Edmonton, Canada",964.0,151839.0,132199.0,Complete
+2023-10-01,WestJet,YHM,"Hamilton, Canada",46.0,8694.0,6314.0,Complete
+2023-10-01,WestJet,YHZ,"Halifax, Canada",22.0,3828.0,3350.0,Complete
+2023-10-01,WestJet,YLW,"Kelowna, Canada",24.0,4044.0,3423.0,Complete
+2023-10-01,WestJet,YOW,"Ottawa, Canada",38.0,6234.0,4332.0,Complete
+2023-10-01,WestJet,YQR,"Regina, Canada",62.0,8940.0,7863.0,Complete
+2023-10-01,WestJet,YVR,"Vancouver, Canada",1912.0,323364.0,277707.0,Complete
+2023-10-01,WestJet,YWG,"Winnipeg, Canada",415.0,65901.0,53784.0,Complete
+2023-10-01,WestJet,YXE,"Saskatoon, Canada",142.0,23616.0,18220.0,Complete
+2023-10-01,WestJet,YYC,"Calgary, Canada",3763.0,606934.0,530991.0,Complete
+2023-10-01,WestJet,YYT,"St. John's, Canada",22.0,3828.0,3220.0,Complete
+2023-10-01,WestJet,YYZ,"Toronto, Canada",1361.0,228102.0,199630.0,Complete
+2024-01-01,Air Canada,YEG,"Edmonton, Canada",167.0,12692.0,10480.0,Complete
+2024-01-01,Air Canada,YHZ,"Halifax, Canada",458.0,43250.0,33842.0,Complete
+2024-01-01,Air Canada,YOW,"Ottawa, Canada",527.0,42559.0,33600.0,Complete
+2024-01-01,Air Canada,YUL,"Montreal, Canada",7553.0,922747.0,717331.0,Complete
+2024-01-01,Air Canada,YVR,"Vancouver, Canada",6234.0,836378.0,679311.0,Complete
+2024-01-01,Air Canada,YWG,"Winnipeg, Canada",1.0,146.0,139.0,Complete
+2024-01-01,Air Canada,YYC,"Calgary, Canada",179.0,26058.0,20507.0,Complete
+2024-01-01,Air Canada,YYZ,"Toronto, Canada",17151.0,2189327.0,1686687.0,Complete
+2024-01-01,Other Canadian,YEG,"Edmonton, Canada",139.0,26229.0,21539.0,Complete
+2024-01-01,Other Canadian,YHZ,"Halifax, Canada",101.0,19119.0,14891.0,Complete
+2024-01-01,Other Canadian,YKF,"Kitchener, Canada",196.0,36954.0,27299.0,Complete
+2024-01-01,Other Canadian,YOW,"Ottawa, Canada",207.0,39123.0,31712.0,Complete
+2024-01-01,Other Canadian,YQB,"Quebec, Canada",148.0,29452.0,26736.0,Complete
+2024-01-01,Other Canadian,YQG,"Windsor, Canada",30.0,5664.0,2502.0,Complete
+2024-01-01,Other Canadian,YQM,"Moncton, Canada",28.0,5332.0,4510.0,Complete
+2024-01-01,Other Canadian,YSJ,"Saint John, Canada",21.0,3966.0,2547.0,Complete
+2024-01-01,Other Canadian,YUL,"Montreal, Canada",882.0,172638.0,139029.0,Complete
+2024-01-01,Other Canadian,YVR,"Vancouver, Canada",313.0,59049.0,46427.0,Complete
+2024-01-01,Other Canadian,YWG,"Winnipeg, Canada",66.0,12462.0,8431.0,Complete
+2024-01-01,Other Canadian,YXU,"London, Canada",40.0,7554.0,5849.0,Complete
+2024-01-01,Other Canadian,YYC,"Calgary, Canada",315.0,59448.0,39186.0,Complete
+2024-01-01,Other Canadian,YYJ,"Victoria, Canada",26.0,4902.0,3204.0,Complete
+2024-01-01,Other Canadian,YYZ,"Toronto, Canada",920.0,173834.0,131617.0,Complete
+2024-01-01,Other foreign,CXH,"Vancouver, Canada",160.0,1460.0,560.0,Complete
+2024-01-01,Other foreign,YHZ,"Halifax, Canada",1.0,312.0,268.0,Complete
+2024-01-01,Other foreign,YUL,"Montreal, Canada",1.0,258.0,209.0,Complete
+2024-01-01,Other foreign,YVR,"Vancouver, Canada",1.0,509.0,355.0,Complete
+2024-01-01,Porter,YOW,"Ottawa, Canada",911.0,88716.0,63792.0,Complete
+2024-01-01,Porter,YTZ,"Toronto, Canada",2648.0,202980.0,129967.0,Complete
+2024-01-01,Porter,YYZ,"Toronto, Canada",1293.0,160332.0,130105.0,Complete
+2024-01-01,US airlines,YEG,"Edmonton, Canada",522.0,39834.0,35357.0,Complete
+2024-01-01,US airlines,YHZ,"Halifax, Canada",2.0,590.0,388.0,Complete
+2024-01-01,US airlines,YLW,"Kelowna, Canada",160.0,12160.0,9947.0,Complete
+2024-01-01,US airlines,YOW,"Ottawa, Canada",1238.0,82194.0,71453.0,Complete
+2024-01-01,US airlines,YQB,"Quebec, Canada",359.0,26030.0,20987.0,Complete
+2024-01-01,US airlines,YQM,"Moncton, Canada",1.0,234.0,228.0,Complete
+2024-01-01,US airlines,YQX,"Gander, Canada",1.0,282.0,261.0,Complete
+2024-01-01,US airlines,YUL,"Montreal, Canada",4637.0,374009.0,305179.0,Complete
+2024-01-01,US airlines,YVR,"Vancouver, Canada",4180.0,502588.0,427177.0,Complete
+2024-01-01,US airlines,YWG,"Winnipeg, Canada",395.0,33397.0,30707.0,Complete
+2024-01-01,US airlines,YWH,"Victoria, Canada",427.0,3304.0,2057.0,Complete
+2024-01-01,US airlines,YYC,"Calgary, Canada",2146.0,284051.0,256796.0,Complete
+2024-01-01,US airlines,YYJ,"Victoria, Canada",449.0,28211.0,21132.0,Complete
+2024-01-01,US airlines,YYR,"Goose Bay, Canada",2.0,576.0,515.0,Complete
+2024-01-01,US airlines,YYZ,"Toronto, Canada",12249.0,1026161.0,833104.0,Complete
+2024-01-01,WestJet,YEG,"Edmonton, Canada",1073.0,171602.0,151302.0,Complete
+2024-01-01,WestJet,YHM,"Hamilton, Canada",154.0,29106.0,25306.0,Complete
+2024-01-01,WestJet,YHZ,"Halifax, Canada",32.0,5550.0,4967.0,Complete
+2024-01-01,WestJet,YLW,"Kelowna, Canada",78.0,14352.0,12388.0,Complete
+2024-01-01,WestJet,YOW,"Ottawa, Canada",104.0,16374.0,14643.0,Complete
+2024-01-01,WestJet,YQR,"Regina, Canada",118.0,16708.0,14731.0,Complete
+2024-01-01,WestJet,YVR,"Vancouver, Canada",2042.0,341454.0,301044.0,Complete
+2024-01-01,WestJet,YWG,"Winnipeg, Canada",569.0,94284.0,80911.0,Complete
+2024-01-01,WestJet,YXE,"Saskatoon, Canada",191.0,31974.0,24758.0,Complete
+2024-01-01,WestJet,YYC,"Calgary, Canada",3663.0,589837.0,530666.0,Complete
+2024-01-01,WestJet,YYJ,"Victoria, Canada",36.0,5088.0,4174.0,Complete
+2024-01-01,WestJet,YYT,"St. John's, Canada",32.0,5484.0,4797.0,Complete
+2024-01-01,WestJet,YYZ,"Toronto, Canada",1330.0,228366.0,207333.0,Complete
+2024-04-01,Air Canada,YEG,"Edmonton, Canada",181.0,13756.0,11497.0,Complete
+2024-04-01,Air Canada,YHZ,"Halifax, Canada",392.0,34780.0,28879.0,Complete
+2024-04-01,Air Canada,YOW,"Ottawa, Canada",293.0,25873.0,18537.0,Complete
+2024-04-01,Air Canada,YUL,"Montreal, Canada",9410.0,1087698.0,854696.0,Complete
+2024-04-01,Air Canada,YVR,"Vancouver, Canada",6472.0,827994.0,666067.0,Complete
+2024-04-01,Air Canada,YYB,"North Bay, Canada",1.0,76.0,67.0,Complete
+2024-04-01,Air Canada,YYC,"Calgary, Canada",183.0,26727.0,22775.0,Complete
+2024-04-01,Air Canada,YYZ,"Toronto, Canada",17877.0,2129419.0,1744510.0,Complete
+2024-04-01,Other Canadian,YEG,"Edmonton, Canada",127.0,23955.0,16602.0,Complete
+2024-04-01,Other Canadian,YHZ,"Halifax, Canada",62.0,11828.0,9146.0,Complete
+2024-04-01,Other Canadian,YKF,"Kitchener, Canada",50.0,9408.0,6077.0,Complete
+2024-04-01,Other Canadian,YOW,"Ottawa, Canada",55.0,10377.0,7265.0,Complete
+2024-04-01,Other Canadian,YQB,"Quebec, Canada",53.0,10537.0,8818.0,Complete
+2024-04-01,Other Canadian,YQM,"Moncton, Canada",23.0,4377.0,3478.0,Complete
+2024-04-01,Other Canadian,YSJ,"Saint John, Canada",9.0,1689.0,995.0,Complete
+2024-04-01,Other Canadian,YUL,"Montreal, Canada",517.0,101567.0,80356.0,Complete
+2024-04-01,Other Canadian,YVR,"Vancouver, Canada",460.0,86745.0,65932.0,Complete
+2024-04-01,Other Canadian,YWG,"Winnipeg, Canada",22.0,4146.0,2440.0,Complete
+2024-04-01,Other Canadian,YXU,"London, Canada",2.0,372.0,201.0,Complete
+2024-04-01,Other Canadian,YYC,"Calgary, Canada",110.0,20769.0,14680.0,Complete
+2024-04-01,Other Canadian,YYJ,"Victoria, Canada",20.0,3768.0,2054.0,Complete
+2024-04-01,Other Canadian,YYZ,"Toronto, Canada",529.0,99867.0,85353.0,Complete
+2024-04-01,Other foreign,CXH,"Vancouver, Canada",179.0,1939.0,948.0,Complete
+2024-04-01,Other foreign,YFB,"Iqaluit, Canada",1.0,402.0,275.0,Complete
+2024-04-01,Other foreign,YHZ,"Halifax, Canada",4.0,1152.0,1117.0,Complete
+2024-04-01,Other foreign,YLW,"Kelowna, Canada",1.0,119.0,0.0,Complete
+2024-04-01,Other foreign,YQR,"Regina, Canada",1.0,119.0,74.0,Complete
+2024-04-01,Other foreign,YUL,"Montreal, Canada",3.0,913.0,751.0,Complete
+2024-04-01,Other foreign,YVR,"Vancouver, Canada",1.0,9.0,1.0,Complete
+2024-04-01,Other foreign,YYZ,"Toronto, Canada",3.0,1015.0,895.0,Complete
+2024-04-01,Porter,YOW,"Ottawa, Canada",956.0,85608.0,57249.0,Complete
+2024-04-01,Porter,YTZ,"Toronto, Canada",3197.0,249366.0,187184.0,Complete
+2024-04-01,Porter,YUL,"Montreal, Canada",7.0,868.0,851.0,Complete
+2024-04-01,Porter,YYZ,"Toronto, Canada",1032.0,127968.0,112748.0,Complete
+2024-04-01,US airlines,YEG,"Edmonton, Canada",636.0,74656.0,62178.0,Complete
+2024-04-01,US airlines,YHZ,"Halifax, Canada",371.0,31609.0,24213.0,Complete
+2024-04-01,US airlines,YJT,"Stephenville, Canada",1.0,176.0,103.0,Complete
+2024-04-01,US airlines,YLW,"Kelowna, Canada",30.0,2280.0,1471.0,Complete
+2024-04-01,US airlines,YOW,"Ottawa, Canada",1390.0,88692.0,77237.0,Complete
+2024-04-01,US airlines,YQB,"Quebec, Canada",607.0,44676.0,35810.0,Complete
+2024-04-01,US airlines,YQM,"Moncton, Canada",1.0,179.0,168.0,Complete
+2024-04-01,US airlines,YQX,"Gander, Canada",2.0,557.0,513.0,Complete
+2024-04-01,US airlines,YQY,"Sydney, Canada",2.0,100.0,0.0,Complete
+2024-04-01,US airlines,YUL,"Montreal, Canada",5272.0,434247.0,367132.0,Complete
+2024-04-01,US airlines,YVR,"Vancouver, Canada",6307.0,800356.0,672290.0,Complete
+2024-04-01,US airlines,YWG,"Winnipeg, Canada",670.0,61587.0,50438.0,Complete
+2024-04-01,US airlines,YWH,"Victoria, Canada",1080.0,8763.0,5600.0,Complete
+2024-04-01,US airlines,YYC,"Calgary, Canada",2489.0,314333.0,276820.0,Complete
+2024-04-01,US airlines,YYJ,"Victoria, Canada",690.0,50404.0,35832.0,Complete
+2024-04-01,US airlines,YYT,"St. John's, Canada",7.0,1836.0,1231.0,Complete
+2024-04-01,US airlines,YYZ,"Toronto, Canada",12520.0,1151994.0,997124.0,Complete
+2024-04-01,US airlines,ZNA,"Nanaimo, Canada",115.0,931.0,529.0,Complete
+2024-04-01,WestJet,YEG,"Edmonton, Canada",1128.0,166764.0,140588.0,Complete
+2024-04-01,WestJet,YHM,"Hamilton, Canada",88.0,16365.0,13183.0,Complete
+2024-04-01,WestJet,YHZ,"Halifax, Canada",37.0,6549.0,5930.0,Complete
+2024-04-01,WestJet,YLW,"Kelowna, Canada",30.0,5094.0,4327.0,Complete
+2024-04-01,WestJet,YOW,"Ottawa, Canada",26.0,3936.0,2997.0,Complete
+2024-04-01,WestJet,YQR,"Regina, Canada",165.0,15114.0,11908.0,Complete
+2024-04-01,WestJet,YVR,"Vancouver, Canada",2047.0,339408.0,295561.0,Complete
+2024-04-01,WestJet,YWG,"Winnipeg, Canada",379.0,62754.0,50349.0,Complete
+2024-04-01,WestJet,YXE,"Saskatoon, Canada",216.0,30948.0,23279.0,Complete
+2024-04-01,WestJet,YYC,"Calgary, Canada",4403.0,699268.0,619418.0,Complete
+2024-04-01,WestJet,YYJ,"Victoria, Canada",34.0,5160.0,4439.0,Complete
+2024-04-01,WestJet,YYT,"St. John's, Canada",44.0,7602.0,6740.0,Complete
+2024-04-01,WestJet,YYZ,"Toronto, Canada",1344.0,236145.0,215678.0,Complete
+2024-07-01,Air Canada,YEG,"Edmonton, Canada",176.0,13376.0,11424.0,Complete
+2024-07-01,Air Canada,YHZ,"Halifax, Canada",349.0,27222.0,23379.0,Complete
+2024-07-01,Air Canada,YOW,"Ottawa, Canada",185.0,14152.0,10516.0,Complete
+2024-07-01,Air Canada,YUL,"Montreal, Canada",9611.0,1084005.0,900618.0,Complete
+2024-07-01,Air Canada,YVR,"Vancouver, Canada",6638.0,823159.0,689878.0,Complete
+2024-07-01,Air Canada,YWG,"Winnipeg, Canada",1.0,146.0,76.0,Complete
+2024-07-01,Air Canada,YXU,"London, Canada",4.0,457.0,306.0,Complete
+2024-07-01,Air Canada,YYC,"Calgary, Canada",177.0,26142.0,22955.0,Complete
+2024-07-01,Air Canada,YYZ,"Toronto, Canada",17888.0,2106231.0,1746547.0,Complete
+2024-07-01,Other Canadian,YEG,"Edmonton, Canada",14.0,2646.0,2095.0,Complete
+2024-07-01,Other Canadian,YQB,"Quebec, Canada",26.0,5174.0,4210.0,Complete
+2024-07-01,Other Canadian,YUL,"Montreal, Canada",386.0,77080.0,66460.0,Complete
+2024-07-01,Other Canadian,YVR,"Vancouver, Canada",319.0,60258.0,51635.0,Complete
+2024-07-01,Other Canadian,YYC,"Calgary, Canada",12.0,2268.0,1764.0,Complete
+2024-07-01,Other Canadian,YYZ,"Toronto, Canada",339.0,64011.0,55164.0,Complete
+2024-07-01,Other foreign,CXH,"Vancouver, Canada",175.0,2561.0,938.0,Complete
+2024-07-01,Other foreign,YEG,"Edmonton, Canada",2.0,448.0,406.0,Complete
+2024-07-01,Other foreign,YHZ,"Halifax, Canada",5.0,1420.0,941.0,Complete
+2024-07-01,Other foreign,YUL,"Montreal, Canada",1.0,292.0,218.0,Complete
+2024-07-01,Other foreign,YVR,"Vancouver, Canada",1.0,236.0,220.0,Complete
+2024-07-01,Other foreign,YWG,"Winnipeg, Canada",2.0,604.0,562.0,Complete
+2024-07-01,Other foreign,YYC,"Calgary, Canada",2.0,553.0,471.0,Complete
+2024-07-01,Other foreign,YYR,"Goose Bay, Canada",3.0,1018.0,937.0,Complete
+2024-07-01,Other foreign,YYT,"St. John's, Canada",4.0,1223.0,1097.0,Complete
+2024-07-01,Porter,YOW,"Ottawa, Canada",968.0,84364.0,62207.0,Complete
+2024-07-01,Porter,YTZ,"Toronto, Canada",3179.0,247962.0,197760.0,Complete
+2024-07-01,Porter,YUL,"Montreal, Canada",182.0,23048.0,17876.0,Complete
+2024-07-01,Porter,YYZ,"Toronto, Canada",1021.0,129004.0,118967.0,Complete
+2024-07-01,US airlines,YEG,"Edmonton, Canada",733.0,77422.0,68199.0,Complete
+2024-07-01,US airlines,YHZ,"Halifax, Canada",1200.0,99676.0,86244.0,Complete
+2024-07-01,US airlines,YOW,"Ottawa, Canada",1479.0,96660.0,85281.0,Complete
+2024-07-01,US airlines,YQB,"Quebec, Canada",1198.0,87116.0,74993.0,Complete
+2024-07-01,US airlines,YQX,"Gander, Canada",1.0,304.0,297.0,Complete
+2024-07-01,US airlines,YUL,"Montreal, Canada",5884.0,509480.0,447427.0,Complete
+2024-07-01,US airlines,YVR,"Vancouver, Canada",7613.0,1015484.0,891640.0,Complete
+2024-07-01,US airlines,YWG,"Winnipeg, Canada",868.0,79409.0,69344.0,Complete
+2024-07-01,US airlines,YWH,"Victoria, Canada",1441.0,12124.0,8541.0,Complete
+2024-07-01,US airlines,YYC,"Calgary, Canada",3771.0,522060.0,465881.0,Complete
+2024-07-01,US airlines,YYJ,"Victoria, Canada",736.0,55800.0,45071.0,Complete
+2024-07-01,US airlines,YYR,"Goose Bay, Canada",1.0,282.0,269.0,Complete
+2024-07-01,US airlines,YYT,"St. John's, Canada",2.0,452.0,411.0,Complete
+2024-07-01,US airlines,YYZ,"Toronto, Canada",12523.0,1235472.0,1102528.0,Complete
+2024-07-01,US airlines,ZNA,"Nanaimo, Canada",380.0,3407.0,2745.0,Complete
+2024-07-01,WestJet,YEG,"Edmonton, Canada",1308.0,187254.0,164514.0,Complete
+2024-07-01,WestJet,YHZ,"Halifax, Canada",26.0,4584.0,3902.0,Complete
+2024-07-01,WestJet,YQR,"Regina, Canada",178.0,13884.0,11773.0,Complete
+2024-07-01,WestJet,YVR,"Vancouver, Canada",2113.0,348734.0,312327.0,Complete
+2024-07-01,WestJet,YWG,"Winnipeg, Canada",269.0,45354.0,38882.0,Complete
+2024-07-01,WestJet,YXE,"Saskatoon, Canada",181.0,24060.0,19402.0,Complete
+2024-07-01,WestJet,YYC,"Calgary, Canada",5162.0,805802.0,719675.0,Complete
+2024-07-01,WestJet,YYT,"St. John's, Canada",26.0,4614.0,4061.0,Complete
+2024-07-01,WestJet,YYZ,"Toronto, Canada",1278.0,226825.0,213627.0,Complete
+2024-10-01,Air Canada,YBG,"Saguenay, Canada",2.0,152.0,73.0,Complete
+2024-10-01,Air Canada,YEG,"Edmonton, Canada",22.0,1672.0,1463.0,Complete
+2024-10-01,Air Canada,YHZ,"Halifax, Canada",113.0,15608.0,10916.0,Complete
+2024-10-01,Air Canada,YLW,"Kelowna, Canada",1.0,78.0,77.0,Complete
+2024-10-01,Air Canada,YOW,"Ottawa, Canada",398.0,44024.0,31138.0,Complete
+2024-10-01,Air Canada,YQB,"Quebec, Canada",73.0,9870.0,7299.0,Complete
+2024-10-01,Air Canada,YUL,"Montreal, Canada",7909.0,960337.0,755428.0,Complete
+2024-10-01,Air Canada,YVR,"Vancouver, Canada",5834.0,745020.0,624022.0,Complete
+2024-10-01,Air Canada,YYC,"Calgary, Canada",177.0,25866.0,20049.0,Complete
+2024-10-01,Air Canada,YYZ,"Toronto, Canada",16432.0,2116698.0,1687070.0,Complete
+2024-10-01,Other Canadian,YEG,"Edmonton, Canada",95.0,17919.0,13608.0,Complete
+2024-10-01,Other Canadian,YHZ,"Halifax, Canada",12.0,2388.0,1133.0,Complete
+2024-10-01,Other Canadian,YKF,"Kitchener, Canada",51.0,9591.0,7634.0,Complete
+2024-10-01,Other Canadian,YQB,"Quebec, Canada",114.0,22686.0,18344.0,Complete
+2024-10-01,Other Canadian,YSJ,"Saint John, Canada",4.0,756.0,363.0,Complete
+2024-10-01,Other Canadian,YUL,"Montreal, Canada",495.0,97416.0,76536.0,Complete
+2024-10-01,Other Canadian,YVR,"Vancouver, Canada",309.0,58389.0,48326.0,Complete
+2024-10-01,Other Canadian,YXU,"London, Canada",8.0,1512.0,1068.0,Complete
+2024-10-01,Other Canadian,YYC,"Calgary, Canada",102.0,19254.0,15219.0,Complete
+2024-10-01,Other Canadian,YYZ,"Toronto, Canada",337.0,63591.0,53399.0,Complete
+2024-10-01,Other foreign,CXH,"Vancouver, Canada",136.0,1292.0,280.0,Complete
+2024-10-01,Other foreign,YUL,"Montreal, Canada",3.0,1061.0,878.0,Complete
+2024-10-01,Other foreign,YYC,"Calgary, Canada",1.0,119.0,0.0,Complete
+2024-10-01,Other foreign,YYR,"Goose Bay, Canada",1.0,186.0,0.0,Complete
+2024-10-01,Other foreign,YYT,"St. John's, Canada",2.0,592.0,521.0,Complete
+2024-10-01,Porter,YHZ,"Halifax, Canada",69.0,9108.0,6105.0,Complete
+2024-10-01,Porter,YOW,"Ottawa, Canada",1097.0,113410.0,84407.0,Complete
+2024-10-01,Porter,YTZ,"Toronto, Canada",2848.0,222144.0,178383.0,Complete
+2024-10-01,Porter,YUL,"Montreal, Canada",205.0,27052.0,18956.0,Complete
+2024-10-01,Porter,YYZ,"Toronto, Canada",2002.0,260392.0,213765.0,Complete
+2024-10-01,US airlines,YEG,"Edmonton, Canada",605.0,73628.0,66291.0,Complete
+2024-10-01,US airlines,YHZ,"Halifax, Canada",446.0,38705.0,33209.0,Complete
+2024-10-01,US airlines,YLW,"Kelowna, Canada",50.0,3800.0,3219.0,Complete
+2024-10-01,US airlines,YOW,"Ottawa, Canada",1559.0,98136.0,86665.0,Complete
+2024-10-01,US airlines,YQB,"Quebec, Canada",633.0,47332.0,40047.0,Complete
+2024-10-01,US airlines,YQX,"Gander, Canada",2.0,334.0,320.0,Complete
+2024-10-01,US airlines,YUL,"Montreal, Canada",4545.0,375237.0,328984.0,Complete
+2024-10-01,US airlines,YVR,"Vancouver, Canada",4366.0,542605.0,469644.0,Complete
+2024-10-01,US airlines,YWG,"Winnipeg, Canada",863.0,72774.0,62416.0,Complete
+2024-10-01,US airlines,YWH,"Victoria, Canada",456.0,3944.0,2469.0,Complete
+2024-10-01,US airlines,YYC,"Calgary, Canada",2271.0,290243.0,262581.0,Complete
+2024-10-01,US airlines,YYJ,"Victoria, Canada",597.0,37220.0,31106.0,Complete
+2024-10-01,US airlines,YYR,"Goose Bay, Canada",2.0,596.0,446.0,Complete
+2024-10-01,US airlines,YYT,"St. John's, Canada",1.0,167.0,148.0,Complete
+2024-10-01,US airlines,YYZ,"Toronto, Canada",12169.0,1159796.0,1006367.0,Complete
+2024-10-01,WestJet,YEG,"Edmonton, Canada",1232.0,194736.0,164903.0,Complete
+2024-10-01,WestJet,YHZ,"Halifax, Canada",26.0,4596.0,3787.0,Complete
+2024-10-01,WestJet,YLW,"Kelowna, Canada",50.0,6702.0,5505.0,Complete
+2024-10-01,WestJet,YOW,"Ottawa, Canada",24.0,4302.0,2939.0,Complete
+2024-10-01,WestJet,YQR,"Regina, Canada",256.0,27180.0,21616.0,Complete
+2024-10-01,WestJet,YVR,"Vancouver, Canada",1976.0,331872.0,290774.0,Complete
+2024-10-01,WestJet,YWG,"Winnipeg, Canada",478.0,77688.0,61706.0,Complete
+2024-10-01,WestJet,YXE,"Saskatoon, Canada",182.0,30462.0,23534.0,Complete
+2024-10-01,WestJet,YYC,"Calgary, Canada",4032.0,654685.0,581256.0,Complete
+2024-10-01,WestJet,YYJ,"Victoria, Canada",4.0,732.0,495.0,Complete
+2024-10-01,WestJet,YYT,"St. John's, Canada",26.0,4422.0,3633.0,Complete
+2024-10-01,WestJet,YYZ,"Toronto, Canada",1133.0,200913.0,172731.0,Complete
+2025-01-01,Air Canada,YHM,"Hamilton, Canada",1.0,136.0,129.0,Complete
+2025-01-01,Air Canada,YHZ,"Halifax, Canada",146.0,20120.0,16096.0,Complete
+2025-01-01,Air Canada,YOW,"Ottawa, Canada",462.0,51874.0,39393.0,Complete
+2025-01-01,Air Canada,YQB,"Quebec, Canada",102.0,14025.0,12175.0,Complete
+2025-01-01,Air Canada,YQT,"Thunder Bay, Canada",1.0,136.0,113.0,Complete
+2025-01-01,Air Canada,YUL,"Montreal, Canada",7251.0,899000.0,691908.0,Complete
+2025-01-01,Air Canada,YVR,"Vancouver, Canada",5713.0,752397.0,608005.0,Complete
+2025-01-01,Air Canada,YXY,"Whitehorse, Canada",1.0,158.0,37.0,Complete
+2025-01-01,Air Canada,YYC,"Calgary, Canada",179.0,26157.0,19484.0,Complete
+2025-01-01,Air Canada,YYZ,"Toronto, Canada",15748.0,2052854.0,1567337.0,Complete
+2025-01-01,Other Canadian,YEG,"Edmonton, Canada",139.0,26205.0,18013.0,Complete
+2025-01-01,Other Canadian,YHZ,"Halifax, Canada",92.0,18128.0,13363.0,Complete
+2025-01-01,Other Canadian,YKF,"Kitchener, Canada",131.0,24729.0,18911.0,Complete
+2025-01-01,Other Canadian,YQB,"Quebec, Canada",122.0,24098.0,20996.0,Complete
+2025-01-01,Other Canadian,YQM,"Moncton, Canada",33.0,6567.0,4867.0,Complete
+2025-01-01,Other Canadian,YSJ,"Saint John, Canada",24.0,4530.0,2482.0,Complete
+2025-01-01,Other Canadian,YUL,"Montreal, Canada",673.0,129152.0,107019.0,Complete
+2025-01-01,Other Canadian,YVR,"Vancouver, Canada",370.0,69804.0,51572.0,Complete
+2025-01-01,Other Canadian,YXU,"London, Canada",52.0,9828.0,6963.0,Complete
+2025-01-01,Other Canadian,YYC,"Calgary, Canada",147.0,27702.0,18501.0,Complete
+2025-01-01,Other Canadian,YYZ,"Toronto, Canada",545.0,102909.0,84777.0,Complete
+2025-01-01,Other foreign,CXH,"Vancouver, Canada",130.0,1200.0,223.0,Complete
+2025-01-01,Other foreign,YHZ,"Halifax, Canada",1.0,293.0,166.0,Complete
+2025-01-01,Other foreign,YQX,"Gander, Canada",1.0,310.0,274.0,Complete
+2025-01-01,Other foreign,YUL,"Montreal, Canada",1.0,364.0,309.0,Complete
+2025-01-01,Other foreign,YYR,"Goose Bay, Canada",1.0,292.0,288.0,Complete
+2025-01-01,Other foreign,YYT,"St. John's, Canada",2.0,522.0,474.0,Complete
+2025-01-01,Other foreign,YYZ,"Toronto, Canada",1.0,349.0,322.0,Complete
+2025-01-01,Porter,YHZ,"Halifax, Canada",242.0,31944.0,25394.0,Complete
+2025-01-01,Porter,YOW,"Ottawa, Canada",1410.0,161550.0,123432.0,Complete
+2025-01-01,Porter,YTZ,"Toronto, Canada",2283.0,178074.0,111764.0,Complete
+2025-01-01,Porter,YUL,"Montreal, Canada",345.0,45540.0,34718.0,Complete
+2025-01-01,Porter,YYZ,"Toronto, Canada",2910.0,384120.0,296671.0,Complete
+2025-01-01,US airlines,YEG,"Edmonton, Canada",541.0,66590.0,56641.0,Complete
+2025-01-01,US airlines,YFB,"Iqaluit, Canada",1.0,276.0,270.0,Complete
+2025-01-01,US airlines,YHZ,"Halifax, Canada",176.0,13791.0,12348.0,Complete
+2025-01-01,US airlines,YLW,"Kelowna, Canada",473.0,35948.0,27331.0,Complete
+2025-01-01,US airlines,YOW,"Ottawa, Canada",1379.0,87504.0,74852.0,Complete
+2025-01-01,US airlines,YQB,"Quebec, Canada",352.0,25958.0,21601.0,Complete
+2025-01-01,US airlines,YUL,"Montreal, Canada",3968.0,321644.0,262087.0,Complete
+2025-01-01,US airlines,YVR,"Vancouver, Canada",3971.0,490936.0,426106.0,Complete
+2025-01-01,US airlines,YWG,"Winnipeg, Canada",919.0,69695.0,56730.0,Complete
+2025-01-01,US airlines,YWH,"Victoria, Canada",407.0,3448.0,2117.0,Complete
+2025-01-01,US airlines,YYC,"Calgary, Canada",2018.0,271124.0,237947.0,Complete
+2025-01-01,US airlines,YYJ,"Victoria, Canada",497.0,29629.0,24293.0,Complete
+2025-01-01,US airlines,YYR,"Goose Bay, Canada",6.0,1218.0,547.0,Complete
+2025-01-01,US airlines,YYT,"St. John's, Canada",5.0,1432.0,1323.0,Complete
+2025-01-01,US airlines,YYZ,"Toronto, Canada",11396.0,1047072.0,811335.0,Complete
+2025-01-01,WestJet,YEG,"Edmonton, Canada",1220.0,198759.0,163661.0,Complete
+2025-01-01,WestJet,YHZ,"Halifax, Canada",26.0,4776.0,4144.0,Complete
+2025-01-01,WestJet,YLW,"Kelowna, Canada",206.0,21246.0,15926.0,Complete
+2025-01-01,WestJet,YOW,"Ottawa, Canada",51.0,8949.0,6336.0,Complete
+2025-01-01,WestJet,YQR,"Regina, Canada",276.0,31848.0,24031.0,Complete
+2025-01-01,WestJet,YVR,"Vancouver, Canada",1945.0,326448.0,283141.0,Complete
+2025-01-01,WestJet,YWG,"Winnipeg, Canada",503.0,84393.0,71048.0,Complete
+2025-01-01,WestJet,YXE,"Saskatoon, Canada",176.0,32088.0,21968.0,Complete
+2025-01-01,WestJet,YYC,"Calgary, Canada",3891.0,632426.0,552343.0,Complete
+2025-01-01,WestJet,YYJ,"Victoria, Canada",18.0,2478.0,1816.0,Complete
+2025-01-01,WestJet,YYT,"St. John's, Canada",32.0,5598.0,4538.0,Complete
+2025-01-01,WestJet,YYZ,"Toronto, Canada",1135.0,197082.0,161603.0,Complete
+2025-04-01,Air Canada,YEG,"Edmonton, Canada",78.0,5928.0,4942.0,A month is missing
+2025-04-01,Air Canada,YHZ,"Halifax, Canada",59.0,8037.0,6166.0,A month is missing
+2025-04-01,Air Canada,YOW,"Ottawa, Canada",157.0,17181.0,11567.0,A month is missing
+2025-04-01,Air Canada,YQB,"Quebec, Canada",34.0,4624.0,3749.0,A month is missing
+2025-04-01,Air Canada,YUL,"Montreal, Canada",6812.0,883284.0,690447.0,A month is missing
+2025-04-01,Air Canada,YVR,"Vancouver, Canada",5037.0,690735.0,539001.0,A month is missing
+2025-04-01,Air Canada,YWG,"Winnipeg, Canada",1.0,146.0,79.0,A month is missing
+2025-04-01,Air Canada,YYC,"Calgary, Canada",192.0,27396.0,21124.0,A month is missing
+2025-04-01,Air Canada,YYZ,"Toronto, Canada",12853.0,1685441.0,1332743.0,A month is missing
+2025-04-01,Other Canadian,YEG,"Edmonton, Canada",16.0,3024.0,1634.0,Complete
+2025-04-01,Other Canadian,YHZ,"Halifax, Canada",45.0,8955.0,5938.0,Complete
+2025-04-01,Other Canadian,YKF,"Kitchener, Canada",23.0,4332.0,2300.0,Complete
+2025-04-01,Other Canadian,YQB,"Quebec, Canada",50.0,9950.0,8125.0,Complete
+2025-04-01,Other Canadian,YQM,"Moncton, Canada",24.0,4776.0,3365.0,Complete
+2025-04-01,Other Canadian,YSJ,"Saint John, Canada",6.0,1134.0,486.0,Complete
+2025-04-01,Other Canadian,YUL,"Montreal, Canada",330.0,64578.0,48146.0,Complete
+2025-04-01,Other Canadian,YVR,"Vancouver, Canada",485.0,91587.0,64338.0,Complete
+2025-04-01,Other Canadian,YXU,"London, Canada",12.0,2262.0,1134.0,Complete
+2025-04-01,Other Canadian,YYC,"Calgary, Canada",15.0,2835.0,1347.0,Complete
+2025-04-01,Other Canadian,YYZ,"Toronto, Canada",299.0,56454.0,47156.0,Complete
+2025-04-01,Other foreign,CXH,"Vancouver, Canada",164.0,1663.0,414.0,Complete
+2025-04-01,Other foreign,YHZ,"Halifax, Canada",1.0,312.0,294.0,Complete
+2025-04-01,Other foreign,YQX,"Gander, Canada",1.0,258.0,248.0,Complete
+2025-04-01,Other foreign,YVR,"Vancouver, Canada",2.0,468.0,83.0,Complete
+2025-04-01,Other foreign,YWG,"Winnipeg, Canada",1.0,334.0,334.0,Complete
+2025-04-01,Other foreign,YYT,"St. John's, Canada",5.0,1522.0,1327.0,Complete
+2025-04-01,Porter,YHZ,"Halifax, Canada",80.0,10560.0,8920.0,Complete
+2025-04-01,Porter,YOW,"Ottawa, Canada",998.0,103224.0,70499.0,Complete
+2025-04-01,Porter,YTZ,"Toronto, Canada",2341.0,182598.0,125318.0,Complete
+2025-04-01,Porter,YUL,"Montreal, Canada",141.0,15102.0,10161.0,Complete
+2025-04-01,Porter,YYZ,"Toronto, Canada",2104.0,277728.0,213641.0,Complete
+2025-04-01,US airlines,YEG,"Edmonton, Canada",666.0,86164.0,70558.0,Complete
+2025-04-01,US airlines,YHZ,"Halifax, Canada",383.0,32957.0,25225.0,Complete
+2025-04-01,US airlines,YLW,"Kelowna, Canada",223.0,16948.0,11441.0,Complete
+2025-04-01,US airlines,YOW,"Ottawa, Canada",1503.0,92604.0,75384.0,Complete
+2025-04-01,US airlines,YQB,"Quebec, Canada",652.0,48183.0,36563.0,Complete
+2025-04-01,US airlines,YQR,"Regina, Canada",97.0,4890.0,3000.0,Complete
+2025-04-01,US airlines,YQX,"Gander, Canada",1.0,284.0,201.0,Complete
+2025-04-01,US airlines,YUL,"Montreal, Canada",4878.0,412740.0,341983.0,Complete
+2025-04-01,US airlines,YVR,"Vancouver, Canada",6410.0,802143.0,657165.0,Complete
+2025-04-01,US airlines,YWG,"Winnipeg, Canada",1165.0,87676.0,69318.0,Complete
+2025-04-01,US airlines,YWH,"Victoria, Canada",1118.0,10159.0,6014.0,Complete
+2025-04-01,US airlines,YYC,"Calgary, Canada",2749.0,370821.0,307153.0,Complete
+2025-04-01,US airlines,YYJ,"Victoria, Canada",686.0,52136.0,34975.0,Complete
+2025-04-01,US airlines,YYT,"St. John's, Canada",6.0,1604.0,1202.0,Complete
+2025-04-01,US airlines,YYZ,"Toronto, Canada",12726.0,1227902.0,1006764.0,Complete
+2025-04-01,US airlines,ZNA,"Nanaimo, Canada",113.0,936.0,540.0,Complete
+2025-04-01,WestJet,YEG,"Edmonton, Canada",1007.0,156441.0,119304.0,Complete
+2025-04-01,WestJet,YHZ,"Halifax, Canada",26.0,4332.0,3484.0,Complete
+2025-04-01,WestJet,YLW,"Kelowna, Canada",48.0,4668.0,2749.0,Complete
+2025-04-01,WestJet,YOW,"Ottawa, Canada",8.0,1392.0,803.0,Complete
+2025-04-01,WestJet,YQL,"Lethbridge, Canada",1.0,132.0,0.0,Complete
+2025-04-01,WestJet,YQR,"Regina, Canada",208.0,19170.0,12732.0,Complete
+2025-04-01,WestJet,YVR,"Vancouver, Canada",2019.0,343572.0,267312.0,Complete
+2025-04-01,WestJet,YWG,"Winnipeg, Canada",306.0,47103.0,33551.0,Complete
+2025-04-01,WestJet,YXE,"Saskatoon, Canada",180.0,30672.0,17312.0,Complete
+2025-04-01,WestJet,YYC,"Calgary, Canada",4972.0,765693.0,618007.0,Complete
+2025-04-01,WestJet,YYJ,"Victoria, Canada",6.0,876.0,570.0,Complete
+2025-04-01,WestJet,YYT,"St. John's, Canada",40.0,6690.0,5074.0,Complete
+2025-04-01,WestJet,YYZ,"Toronto, Canada",983.0,164886.0,135448.0,Complete
+2025-07-01,Air Canada,YEG,"Edmonton, Canada",129.0,9804.0,8649.0,Complete
+2025-07-01,Air Canada,YOW,"Ottawa, Canada",143.0,10868.0,7183.0,Complete
+2025-07-01,Air Canada,YUL,"Montreal, Canada",8666.0,960039.0,769018.0,Complete
+2025-07-01,Air Canada,YVR,"Vancouver, Canada",5724.0,722870.0,575373.0,Complete
+2025-07-01,Air Canada,YWG,"Winnipeg, Canada",1.0,146.0,126.0,Complete
+2025-07-01,Air Canada,YYC,"Calgary, Canada",179.0,25100.0,22193.0,Complete
+2025-07-01,Air Canada,YYZ,"Toronto, Canada",14643.0,1683464.0,1389925.0,Complete
+2025-07-01,Other Canadian,YQB,"Quebec, Canada",18.0,3582.0,2962.0,Complete
+2025-07-01,Other Canadian,YUL,"Montreal, Canada",279.0,55521.0,46227.0,Complete
+2025-07-01,Other Canadian,YVR,"Vancouver, Canada",377.0,71187.0,59345.0,Complete
+2025-07-01,Other Canadian,YYZ,"Toronto, Canada",185.0,34935.0,31318.0,Complete
+2025-07-01,Other foreign,CXH,"Vancouver, Canada",172.0,1836.0,661.0,Complete
+2025-07-01,Other foreign,YEG,"Edmonton, Canada",1.0,119.0,99.0,Complete
+2025-07-01,Other foreign,YHZ,"Halifax, Canada",3.0,735.0,690.0,Complete
+2025-07-01,Other foreign,YQM,"Moncton, Canada",1.0,310.0,230.0,Complete
+2025-07-01,Other foreign,YQX,"Gander, Canada",1.0,310.0,259.0,Complete
+2025-07-01,Other foreign,YUL,"Montreal, Canada",2.0,596.0,536.0,Complete
+2025-07-01,Other foreign,YVR,"Vancouver, Canada",1.0,336.0,330.0,Complete
+2025-07-01,Other foreign,YWG,"Winnipeg, Canada",1.0,119.0,102.0,Complete
+2025-07-01,Other foreign,YYR,"Goose Bay, Canada",2.0,615.0,485.0,Complete
+2025-07-01,Other foreign,YYT,"St. John's, Canada",1.0,328.0,324.0,Complete
+2025-07-01,Other foreign,YYZ,"Toronto, Canada",1.0,280.0,230.0,Complete
+2025-07-01,Porter,YOW,"Ottawa, Canada",808.0,79386.0,55280.0,Complete
+2025-07-01,Porter,YTZ,"Toronto, Canada",2443.0,190554.0,141292.0,Complete
+2025-07-01,Porter,YUL,"Montreal, Canada",295.0,23010.0,13019.0,Complete
+2025-07-01,Porter,YYZ,"Toronto, Canada",1642.0,216761.0,168819.0,Complete
+2025-07-01,US airlines,YEG,"Edmonton, Canada",919.0,105313.0,91602.0,Complete
+2025-07-01,US airlines,YHZ,"Halifax, Canada",1261.0,111536.0,90585.0,Complete
+2025-07-01,US airlines,YLW,"Kelowna, Canada",184.0,13984.0,12218.0,Complete
+2025-07-01,US airlines,YMX,"Montreal, Canada",1.0,70.0,0.0,Complete
+2025-07-01,US airlines,YOW,"Ottawa, Canada",1670.0,102776.0,85261.0,Complete
+2025-07-01,US airlines,YQB,"Quebec, Canada",1437.0,104282.0,85171.0,Complete
+2025-07-01,US airlines,YQR,"Regina, Canada",188.0,9400.0,7073.0,Complete
+2025-07-01,US airlines,YQX,"Gander, Canada",1.0,160.0,142.0,Complete
+2025-07-01,US airlines,YUL,"Montreal, Canada",5159.0,456587.0,395411.0,Complete
+2025-07-01,US airlines,YVR,"Vancouver, Canada",8435.0,1121895.0,945852.0,Complete
+2025-07-01,US airlines,YWG,"Winnipeg, Canada",1256.0,93674.0,78769.0,Complete
+2025-07-01,US airlines,YWH,"Victoria, Canada",1326.0,12268.0,8252.0,Complete
+2025-07-01,US airlines,YYC,"Calgary, Canada",3611.0,499288.0,448570.0,Complete
+2025-07-01,US airlines,YYJ,"Victoria, Canada",834.0,63384.0,45247.0,Complete
+2025-07-01,US airlines,YYR,"Goose Bay, Canada",1.0,208.0,158.0,Complete
+2025-07-01,US airlines,YYT,"St. John's, Canada",8.0,1948.0,1461.0,Complete
+2025-07-01,US airlines,YYZ,"Toronto, Canada",12596.0,1219848.0,1075304.0,Complete
+2025-07-01,US airlines,ZNA,"Nanaimo, Canada",406.0,3566.0,2880.0,Complete
+2025-07-01,WestJet,YEG,"Edmonton, Canada",705.0,102237.0,80507.0,Complete
+2025-07-01,WestJet,YHZ,"Halifax, Canada",26.0,3882.0,3064.0,Complete
+2025-07-01,WestJet,YQR,"Regina, Canada",181.0,14118.0,9321.0,Complete
+2025-07-01,WestJet,YVR,"Vancouver, Canada",1742.0,297541.0,244466.0,Complete
+2025-07-01,WestJet,YWG,"Winnipeg, Canada",102.0,16218.0,11070.0,Complete
+2025-07-01,WestJet,YXE,"Saskatoon, Canada",184.0,33918.0,19520.0,Complete
+2025-07-01,WestJet,YYC,"Calgary, Canada",5218.0,805104.0,688910.0,Complete
+2025-07-01,WestJet,YYT,"St. John's, Canada",26.0,4392.0,3369.0,Complete
+2025-07-01,WestJet,YYZ,"Toronto, Canada",737.0,126312.0,109607.0,Complete
+2025-10-01,Air Canada,YHZ,"Halifax, Canada",41.0,6801.0,4828.0,Complete
+2025-10-01,Air Canada,YOW,"Ottawa, Canada",193.0,21109.0,13158.0,Complete
+2025-10-01,Air Canada,YQB,"Quebec, Canada",56.0,10591.0,6630.0,Complete
+2025-10-01,Air Canada,YUL,"Montreal, Canada",7438.0,870895.0,695458.0,Complete
+2025-10-01,Air Canada,YVR,"Vancouver, Canada",5379.0,695993.0,551629.0,Complete
+2025-10-01,Air Canada,YYC,"Calgary, Canada",196.0,30393.0,20250.0,Complete
+2025-10-01,Air Canada,YYZ,"Toronto, Canada",14944.0,1838056.0,1485844.0,Complete
+2025-10-01,Other Canadian,YEG,"Edmonton, Canada",1.0,189.0,2.0,Complete
+2025-10-01,Other Canadian,YHZ,"Halifax, Canada",6.0,1194.0,510.0,Complete
+2025-10-01,Other Canadian,YQB,"Quebec, Canada",100.0,19900.0,16165.0,Complete
+2025-10-01,Other Canadian,YUL,"Montreal, Canada",225.0,44775.0,34459.0,Complete
+2025-10-01,Other Canadian,YVR,"Vancouver, Canada",293.0,55371.0,43159.0,Complete
+2025-10-01,Other Canadian,YYC,"Calgary, Canada",1.0,189.0,2.0,Complete
+2025-10-01,Other Canadian,YYZ,"Toronto, Canada",237.0,44688.0,40326.0,Complete
+2025-10-01,Other foreign,CXH,"Vancouver, Canada",24.0,276.0,65.0,Complete
+2025-10-01,Other foreign,YHZ,"Halifax, Canada",1.0,302.0,191.0,Complete
+2025-10-01,Other foreign,YUL,"Montreal, Canada",1.0,279.0,238.0,Complete
+2025-10-01,Other foreign,YVR,"Vancouver, Canada",1.0,324.0,234.0,Complete
+2025-10-01,Other foreign,YWG,"Winnipeg, Canada",1.0,119.0,80.0,Complete
+2025-10-01,Other foreign,YYT,"St. John's, Canada",2.0,612.0,588.0,Complete
+2025-10-01,Other foreign,YYZ,"Toronto, Canada",1.0,281.0,274.0,Complete
+2025-10-01,Porter,YHM,"Hamilton, Canada",45.0,5940.0,4070.0,Complete
+2025-10-01,Porter,YHZ,"Halifax, Canada",60.0,7920.0,5846.0,Complete
+2025-10-01,Porter,YOW,"Ottawa, Canada",1024.0,107520.0,69763.0,Complete
+2025-10-01,Porter,YTZ,"Toronto, Canada",2427.0,189306.0,126561.0,Complete
+2025-10-01,Porter,YUL,"Montreal, Canada",262.0,25620.0,17313.0,Complete
+2025-10-01,Porter,YYZ,"Toronto, Canada",2231.0,294492.0,213867.0,Complete
+2025-10-01,US airlines,YEG,"Edmonton, Canada",778.0,100661.0,87323.0,Complete
+2025-10-01,US airlines,YGE,"Gorge Harbor, Canada",1.0,6.0,2.0,Complete
+2025-10-01,US airlines,YHZ,"Halifax, Canada",489.0,41512.0,34257.0,Complete
+2025-10-01,US airlines,YLW,"Kelowna, Canada",206.0,15656.0,12319.0,Complete
+2025-10-01,US airlines,YMX,"Montreal, Canada",2.0,135.0,0.0,Complete
+2025-10-01,US airlines,YOW,"Ottawa, Canada",1633.0,107900.0,86793.0,Complete
+2025-10-01,US airlines,YQB,"Quebec, Canada",865.0,65643.0,53375.0,Complete
+2025-10-01,US airlines,YQL,"Lethbridge, Canada",2.0,152.0,120.0,Complete
+2025-10-01,US airlines,YQR,"Regina, Canada",194.0,9700.0,6777.0,Complete
+2025-10-01,US airlines,YQX,"Gander, Canada",6.0,1611.0,1517.0,Complete
+2025-10-01,US airlines,YUL,"Montreal, Canada",4099.0,336139.0,285550.0,Complete
+2025-10-01,US airlines,YVR,"Vancouver, Canada",4570.0,553670.0,449785.0,Complete
+2025-10-01,US airlines,YWG,"Winnipeg, Canada",1003.0,74848.0,62797.0,Complete
+2025-10-01,US airlines,YWH,"Victoria, Canada",578.0,5045.0,3213.0,Complete
+2025-10-01,US airlines,YYC,"Calgary, Canada",2318.0,301697.0,258623.0,Complete
+2025-10-01,US airlines,YYJ,"Victoria, Canada",481.0,36556.0,28096.0,Complete
+2025-10-01,US airlines,YYT,"St. John's, Canada",2.0,544.0,305.0,Complete
+2025-10-01,US airlines,YYZ,"Toronto, Canada",11727.0,1086151.0,903587.0,Complete
+2025-10-01,US airlines,ZNA,"Nanaimo, Canada",1.0,6.0,2.0,Complete
+2025-10-01,WestJet,YEG,"Edmonton, Canada",939.0,140982.0,110093.0,Complete
+2025-10-01,WestJet,YHZ,"Halifax, Canada",8.0,1224.0,1135.0,Complete
+2025-10-01,WestJet,YLW,"Kelowna, Canada",102.0,10536.0,5694.0,Complete
+2025-10-01,WestJet,YQR,"Regina, Canada",234.0,23130.0,14952.0,Complete
+2025-10-01,WestJet,YVR,"Vancouver, Canada",1581.0,271224.0,215058.0,Complete
+2025-10-01,WestJet,YWG,"Winnipeg, Canada",294.0,48192.0,33660.0,Complete
+2025-10-01,WestJet,YXE,"Saskatoon, Canada",166.0,28995.0,18672.0,Complete
+2025-10-01,WestJet,YYC,"Calgary, Canada",3950.0,613698.0,510453.0,Complete
+2025-10-01,WestJet,YYT,"St. John's, Canada",26.0,4584.0,3501.0,Complete
+2025-10-01,WestJet,YYZ,"Toronto, Canada",901.0,154695.0,124075.0,Complete
+2026-01-01,Air Canada,YHZ,"Halifax, Canada",86.0,14259.0,10815.0,Complete
+2026-01-01,Air Canada,YLW,"Kelowna, Canada",2.0,596.0,542.0,Complete
+2026-01-01,Air Canada,YOW,"Ottawa, Canada",247.0,32567.0,23031.0,Complete
+2026-01-01,Air Canada,YQB,"Quebec, Canada",75.0,14175.0,11638.0,Complete
+2026-01-01,Air Canada,YTZ,"Toronto, Canada",19.0,1482.0,894.0,Complete
+2026-01-01,Air Canada,YUL,"Montreal, Canada",6937.0,844914.0,685177.0,Complete
+2026-01-01,Air Canada,YVR,"Vancouver, Canada",5405.0,689546.0,578416.0,Complete
+2026-01-01,Air Canada,YWG,"Winnipeg, Canada",2.0,304.0,209.0,Complete
+2026-01-01,Air Canada,YYC,"Calgary, Canada",193.0,25628.0,21119.0,Complete
+2026-01-01,Air Canada,YYZ,"Toronto, Canada",14163.0,1794856.0,1463969.0,Complete
+2026-01-01,Other Canadian,YHZ,"Halifax, Canada",14.0,2786.0,1922.0,Complete
+2026-01-01,Other Canadian,YOW,"Ottawa, Canada",7.0,2324.0,330.0,Complete
+2026-01-01,Other Canadian,YQB,"Quebec, Canada",136.0,27064.0,24321.0,Complete
+2026-01-01,Other Canadian,YUL,"Montreal, Canada",308.0,61558.0,51245.0,Complete
+2026-01-01,Other Canadian,YVR,"Vancouver, Canada",242.0,45708.0,33631.0,Complete
+2026-01-01,Other Canadian,YYZ,"Toronto, Canada",431.0,81264.0,69093.0,Complete
+2026-01-01,Other foreign,YEG,"Edmonton, Canada",1.0,329.0,311.0,Complete
+2026-01-01,Other foreign,YHZ,"Halifax, Canada",1.0,294.0,289.0,Complete
+2026-01-01,Other foreign,YUL,"Montreal, Canada",2.0,592.0,483.0,Complete
+2026-01-01,Other foreign,YYT,"St. John's, Canada",2.0,573.0,526.0,Complete
+2026-01-01,Porter,YHM,"Hamilton, Canada",195.0,25608.0,19269.0,Complete
+2026-01-01,Porter,YHZ,"Halifax, Canada",156.0,20592.0,17548.0,Complete
+2026-01-01,Porter,YOW,"Ottawa, Canada",1302.0,151344.0,111989.0,Complete
+2026-01-01,Porter,YTZ,"Toronto, Canada",1644.0,128232.0,81260.0,Complete
+2026-01-01,Porter,YUL,"Montreal, Canada",263.0,34176.0,27720.0,Complete
+2026-01-01,Porter,YVR,"Vancouver, Canada",102.0,13464.0,9136.0,Complete
+2026-01-01,Porter,YYZ,"Toronto, Canada",2663.0,351516.0,265838.0,Complete
+2026-01-01,US airlines,YEG,"Edmonton, Canada",716.0,94836.0,82995.0,Complete
+2026-01-01,US airlines,YHZ,"Halifax, Canada",176.0,13560.0,12290.0,Complete
+2026-01-01,US airlines,YLW,"Kelowna, Canada",486.0,36936.0,28919.0,Complete
+2026-01-01,US airlines,YMX,"Montreal, Canada",2.0,130.0,0.0,Complete
+2026-01-01,US airlines,YOW,"Ottawa, Canada",1472.0,96324.0,79176.0,Complete
+2026-01-01,US airlines,YQB,"Quebec, Canada",347.0,26372.0,22128.0,Complete
+2026-01-01,US airlines,YQR,"Regina, Canada",188.0,9400.0,6983.0,Complete
+2026-01-01,US airlines,YQX,"Gander, Canada",1.0,304.0,158.0,Complete
+2026-01-01,US airlines,YUL,"Montreal, Canada",3723.0,299664.0,244148.0,Complete
+2026-01-01,US airlines,YVR,"Vancouver, Canada",4152.0,501294.0,434019.0,Complete
+2026-01-01,US airlines,YWG,"Winnipeg, Canada",692.0,52208.0,44677.0,Complete
+2026-01-01,US airlines,YWH,"Victoria, Canada",470.0,4000.0,2665.0,Complete
+2026-01-01,US airlines,YYC,"Calgary, Canada",2071.0,267866.0,236933.0,Complete
+2026-01-01,US airlines,YYJ,"Victoria, Canada",381.0,28956.0,24504.0,Complete
+2026-01-01,US airlines,YYR,"Goose Bay, Canada",1.0,282.0,139.0,Complete
+2026-01-01,US airlines,YYT,"St. John's, Canada",4.0,907.0,767.0,Complete
+2026-01-01,US airlines,YYZ,"Toronto, Canada",10976.0,978300.0,784478.0,Complete
+2026-01-01,WestJet,YEG,"Edmonton, Canada",911.0,144504.0,118552.0,Complete
+2026-01-01,WestJet,YLW,"Kelowna, Canada",124.0,11646.0,8242.0,Complete
+2026-01-01,WestJet,YQR,"Regina, Canada",247.0,26466.0,17171.0,Complete
+2026-01-01,WestJet,YUL,"Montreal, Canada",1.0,189.0,145.0,Complete
+2026-01-01,WestJet,YVR,"Vancouver, Canada",1580.0,271884.0,226332.0,Complete
+2026-01-01,WestJet,YWG,"Winnipeg, Canada",358.0,54570.0,45478.0,Complete
+2026-01-01,WestJet,YXE,"Saskatoon, Canada",144.0,24909.0,15611.0,Complete
+2026-01-01,WestJet,YYC,"Calgary, Canada",3563.0,553547.0,485588.0,Complete
+2026-01-01,WestJet,YYT,"St. John's, Canada",29.0,5034.0,3756.0,Complete
+2026-01-01,WestJet,YYZ,"Toronto, Canada",839.0,143196.0,118884.0,Complete
+2026-04-01,Air Canada,YEG,"Edmonton, Canada",104.0,7904.0,6251.0,A month is missing
+2026-04-01,Air Canada,YHZ,"Halifax, Canada",24.0,4056.0,3625.0,A month is missing
+2026-04-01,Air Canada,YOW,"Ottawa, Canada",160.0,13157.0,9018.0,A month is missing
+2026-04-01,Air Canada,YQB,"Quebec, Canada",12.0,2268.0,1678.0,A month is missing
+2026-04-01,Air Canada,YTZ,"Toronto, Canada",817.0,63726.0,50521.0,A month is missing
+2026-04-01,Air Canada,YUL,"Montreal, Canada",7486.0,842443.0,657156.0,A month is missing
+2026-04-01,Air Canada,YVR,"Vancouver, Canada",4882.0,606305.0,515036.0,A month is missing
+2026-04-01,Air Canada,YWG,"Winnipeg, Canada",1.0,169.0,163.0,A month is missing
+2026-04-01,Air Canada,YYC,"Calgary, Canada",182.0,27766.0,22869.0,A month is missing
+2026-04-01,Air Canada,YYZ,"Toronto, Canada",13665.0,1576030.0,1281004.0,A month is missing
+2026-04-01,Other Canadian,YEG,"Edmonton, Canada",1.0,332.0,0.0,Complete
+2026-04-01,Other Canadian,YHZ,"Halifax, Canada",10.0,1990.0,1183.0,Complete
+2026-04-01,Other Canadian,YOD,"Cold Lake, Canada",1.0,332.0,86.0,Complete
+2026-04-01,Other Canadian,YQB,"Quebec, Canada",62.0,12338.0,9747.0,Complete
+2026-04-01,Other Canadian,YUL,"Montreal, Canada",150.0,29850.0,23488.0,Complete
+2026-04-01,Other Canadian,YVR,"Vancouver, Canada",159.0,30033.0,23598.0,Complete
+2026-04-01,Other Canadian,YYZ,"Toronto, Canada",181.0,34158.0,26379.0,Complete
+2026-04-01,Other foreign,CXH,"Vancouver, Canada",226.0,2041.0,696.0,Complete
+2026-04-01,Other foreign,YEG,"Edmonton, Canada",1.0,329.0,280.0,Complete
+2026-04-01,Other foreign,YHZ,"Halifax, Canada",1.0,329.0,0.0,Complete
+2026-04-01,Other foreign,YUL,"Montreal, Canada",1.0,328.0,208.0,Complete
+2026-04-01,Other foreign,YWH,"Victoria, Canada",40.0,760.0,162.0,Complete
+2026-04-01,Other foreign,YYT,"St. John's, Canada",1.0,171.0,160.0,Complete
+2026-04-01,Other foreign,YYZ,"Toronto, Canada",2.0,613.0,569.0,Complete
+2026-04-01,Porter,YHM,"Hamilton, Canada",93.0,12276.0,8506.0,Complete
+2026-04-01,Porter,YHZ,"Halifax, Canada",52.0,6864.0,6285.0,Complete
+2026-04-01,Porter,YOW,"Ottawa, Canada",805.0,80448.0,53086.0,Complete
+2026-04-01,Porter,YTZ,"Toronto, Canada",2334.0,182052.0,116101.0,Complete
+2026-04-01,Porter,YUL,"Montreal, Canada",259.0,22416.0,12403.0,Complete
+2026-04-01,Porter,YVR,"Vancouver, Canada",30.0,3960.0,2802.0,Complete
+2026-04-01,Porter,YYZ,"Toronto, Canada",2135.0,281820.0,213828.0,Complete
+2026-04-01,US airlines,YEG,"Edmonton, Canada",794.0,104986.0,87667.0,Complete
+2026-04-01,US airlines,YHZ,"Halifax, Canada",602.0,50357.0,41218.0,Complete
+2026-04-01,US airlines,YLW,"Kelowna, Canada",181.0,13756.0,10480.0,Complete
+2026-04-01,US airlines,YMX,"Montreal, Canada",1.0,65.0,0.0,Complete
+2026-04-01,US airlines,YOW,"Ottawa, Canada",1794.0,126152.0,99697.0,Complete
+2026-04-01,US airlines,YQB,"Quebec, Canada",880.0,64725.0,51826.0,Complete
+2026-04-01,US airlines,YQR,"Regina, Canada",192.0,9600.0,6711.0,Complete
+2026-04-01,US airlines,YQX,"Gander, Canada",1.0,272.0,228.0,Complete
+2026-04-01,US airlines,YUL,"Montreal, Canada",4850.0,412778.0,345655.0,Complete
+2026-04-01,US airlines,YVR,"Vancouver, Canada",6627.0,852595.0,735029.0,Complete
+2026-04-01,US airlines,YWG,"Winnipeg, Canada",1093.0,81538.0,67629.0,Complete
+2026-04-01,US airlines,YWH,"Victoria, Canada",1062.0,9491.0,6086.0,Complete
+2026-04-01,US airlines,YYC,"Calgary, Canada",2679.0,358573.0,303392.0,Complete
+2026-04-01,US airlines,YYJ,"Victoria, Canada",538.0,40888.0,33997.0,Complete
+2026-04-01,US airlines,YYZ,"Toronto, Canada",12839.0,1245729.0,1043787.0,Complete
+2026-04-01,US airlines,ZNA,"Nanaimo, Canada",115.0,870.0,534.0,Complete
+2026-04-01,WestJet,YEG,"Edmonton, Canada",614.0,93186.0,72838.0,Complete
+2026-04-01,WestJet,YHM,"Hamilton, Canada",1.0,174.0,79.0,Complete
+2026-04-01,WestJet,YHZ,"Halifax, Canada",88.0,15372.0,8323.0,Complete
+2026-04-01,WestJet,YLW,"Kelowna, Canada",34.0,3420.0,1645.0,Complete
+2026-04-01,WestJet,YQR,"Regina, Canada",204.0,18054.0,10248.0,Complete
+2026-04-01,WestJet,YVR,"Vancouver, Canada",1240.0,214683.0,176072.0,Complete
+2026-04-01,WestJet,YWG,"Winnipeg, Canada",130.0,20394.0,14886.0,Complete
+2026-04-01,WestJet,YXE,"Saskatoon, Canada",95.0,15138.0,9391.0,Complete
+2026-04-01,WestJet,YYC,"Calgary, Canada",4643.0,723763.0,583026.0,Complete
+2026-04-01,WestJet,YYT,"St. John's, Canada",22.0,3690.0,3174.0,Complete
+2026-04-01,WestJet,YYZ,"Toronto, Canada",733.0,126348.0,99178.0,Complete
+2026-07-01,Air Canada,YEG,"Edmonton, Canada",130.0,9880.0,8846.0,Complete
+2026-07-01,Air Canada,YHZ,"Halifax, Canada",1.0,298.0,235.0,Complete
+2026-07-01,Air Canada,YOW,"Ottawa, Canada",154.0,11698.0,8458.0,Complete
+2026-07-01,Air Canada,YTZ,"Toronto, Canada",1550.0,120900.0,84862.0,Complete
+2026-07-01,Air Canada,YUL,"Montreal, Canada",9205.0,1067835.0,886032.0,Complete
+2026-07-01,Air Canada,YVR,"Vancouver, Canada",5412.0,710626.0,619182.0,Complete
+2026-07-01,Air Canada,YWG,"Winnipeg, Canada",1.0,137.0,134.0,Complete
+2026-07-01,Air Canada,YYC,"Calgary, Canada",199.0,30327.0,27208.0,Complete
+2026-07-01,Air Canada,YYZ,"Toronto, Canada",15412.0,1874171.0,1591655.0,Complete
+2026-07-01,Other Canadian,YVR,"Vancouver, Canada",161.0,30429.0,26110.0,Complete
+2026-07-01,Other Canadian,YYZ,"Toronto, Canada",99.0,18687.0,16489.0,Complete
+2026-07-01,Other foreign,CXH,"Vancouver, Canada",286.0,2634.0,1021.0,Complete
+2026-07-01,Other foreign,YEG,"Edmonton, Canada",1.0,335.0,307.0,Complete
+2026-07-01,Other foreign,YQX,"Gander, Canada",1.0,296.0,255.0,Complete
+2026-07-01,Other foreign,YUL,"Montreal, Canada",3.0,968.0,837.0,Complete
+2026-07-01,Other foreign,YWH,"Victoria, Canada",176.0,3314.0,789.0,Complete
+2026-07-01,Other foreign,YYT,"St. John's, Canada",5.0,1328.0,997.0,Complete
+2026-07-01,Other foreign,YYZ,"Toronto, Canada",3.0,1084.0,704.0,Complete
+2026-07-01,Porter,YHM,"Hamilton, Canada",46.0,6072.0,4934.0,Complete
+2026-07-01,Porter,YOW,"Ottawa, Canada",591.0,52686.0,36911.0,Complete
+2026-07-01,Porter,YTZ,"Toronto, Canada",2556.0,199368.0,132684.0,Complete
+2026-07-01,Porter,YUL,"Montreal, Canada",401.0,31278.0,17790.0,Complete
+2026-07-01,Porter,YYZ,"Toronto, Canada",2163.0,285408.0,225786.0,Complete
+2026-07-01,US airlines,BC5,"Dent Island, Canada",1.0,10.0,2.0,Complete
+2026-07-01,US airlines,YEG,"Edmonton, Canada",932.0,115820.0,96897.0,Complete
+2026-07-01,US airlines,YHZ,"Halifax, Canada",1344.0,110163.0,95751.0,Complete
+2026-07-01,US airlines,YLW,"Kelowna, Canada",170.0,12920.0,10313.0,Complete
+2026-07-01,US airlines,YOW,"Ottawa, Canada",1743.0,128063.0,102175.0,Complete
+2026-07-01,US airlines,YQB,"Quebec, Canada",1583.0,116632.0,91001.0,Complete
+2026-07-01,US airlines,YQR,"Regina, Canada",194.0,9700.0,7212.0,Complete
+2026-07-01,US airlines,YQX,"Gander, Canada",1.0,234.0,192.0,Complete
+2026-07-01,US airlines,YUL,"Montreal, Canada",5016.0,458327.0,398620.0,Complete
+2026-07-01,US airlines,YVR,"Vancouver, Canada",8355.0,1125292.0,1011831.0,Complete
+2026-07-01,US airlines,YWG,"Winnipeg, Canada",1283.0,96268.0,80110.0,Complete
+2026-07-01,US airlines,YWH,"Victoria, Canada",1137.0,10649.0,7276.0,Complete
+2026-07-01,US airlines,YYC,"Calgary, Canada",3696.0,539440.0,478911.0,Complete
+2026-07-01,US airlines,YYJ,"Victoria, Canada",637.0,48412.0,40722.0,Complete
+2026-07-01,US airlines,YYR,"Goose Bay, Canada",1.0,281.0,254.0,Complete
+2026-07-01,US airlines,YYT,"St. John's, Canada",8.0,2176.0,1522.0,Complete
+2026-07-01,US airlines,YYZ,"Toronto, Canada",12759.0,1288730.0,1125209.0,Complete
+2026-07-01,US airlines,ZNA,"Nanaimo, Canada",315.0,2845.0,2263.0,Complete
+2026-07-01,WestJet,YEG,"Edmonton, Canada",514.0,76572.0,62494.0,Complete
+2026-07-01,WestJet,YHZ,"Halifax, Canada",167.0,27777.0,16982.0,Complete
+2026-07-01,WestJet,YQB,"Quebec, Canada",1.0,174.0,103.0,Complete
+2026-07-01,WestJet,YQR,"Regina, Canada",163.0,12714.0,8168.0,Complete
+2026-07-01,WestJet,YVR,"Vancouver, Canada",907.0,157749.0,132789.0,Complete
+2026-07-01,WestJet,YWG,"Winnipeg, Canada",10.0,1770.0,1123.0,Complete
+2026-07-01,WestJet,YXE,"Saskatoon, Canada",75.0,11028.0,7083.0,Complete
+2026-07-01,WestJet,YYC,"Calgary, Canada",5271.0,850920.0,719465.0,Complete
+2026-07-01,WestJet,YYZ,"Toronto, Canada",459.0,78804.0,61836.0,Complete

@@ -1,0 +1,38 @@
+# To move the report forward one quarter:
+#   1. Update as_of
+#   2. Add the new months to config/db1c_manifest.csv
+#   3. Add the last forecast quarter to score_on
+#   4. Run `uv run refresh` and resolve any new data problems or outdated statements it reports
+as_of = "2026-09"          # latest month published for T-100, DB1C and Form 41
+# Tableau Public link, shown at the top of the README
+dashboard = "https://public.tableau.com/app/profile/jasraj.gosal/viz/Whichairlineroutesmakemoney/Whichroutesmakemoney"
+
+[window]
+history_start = "2023-01"  # traffic, reliability and unit-cost history
+fares_start = "2025-07"    # first month of DB1C, the new 40% fare survey
+
+[routes]
+# Minimum size for a route to be ranked.
+min_departures = 200       # both directions, trailing 12 months (about 2 round trips a week)
+min_passengers = 10000
+min_quarters = 4
+min_fare_sample = 300      # surveyed passengers behind the average fare
+# Largest change in margin allowed when connecting fares are split by the square root of distance instead.
+max_split_sensitivity = 0.10
+
+[fares]
+# Survey records outside these limits are excluded. Net fare excludes tax and covers one direction.
+min_paid_fare = 5.0        # lower values are award and flight-pass tickets, where only tax is paid
+max_net_fare = 3000.0
+max_yield_per_mile = 5.0
+
+[forecast]
+# The method is selected on choose_on and evaluated on score_on.
+choose_on = ["2025Q1", "2025Q2", "2025Q3", "2025Q4"]
+score_on = ["2026Q1", "2026Q2", "2026Q3"]
+routes_per_airline = 50    # busiest routes in the calendar year before the first test
+canada_routes = 20
+
+[resources]
+duckdb_memory = "3GB"
+duckdb_threads = 6
